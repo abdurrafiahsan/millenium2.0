@@ -31,7 +31,7 @@ Open means no full resolution. Partial means a special case was proved or claime
 | &nbsp;&nbsp;(a)4(i) | NP ≠ coNP | Open |  |
 | &nbsp;&nbsp;(a)4(ii) | No optimal proof system | Open |  |
 | &nbsp;&nbsp;(a)5 | The polynomial hierarchy is infinite | Open |  |
-| &nbsp;&nbsp;(b)1 | BPP ≠ BQP | Open |  |
+| &nbsp;&nbsp;(b)1 | BPP ≠ BQP | Open | A "P = BQP" rumor (Dec 4) was denied; no proof either way |
 | &nbsp;&nbsp;(b)2 | BQP ⊄ PH | Open |  |
 
 ### Tier A
@@ -50,7 +50,7 @@ Open means no full resolution. Partial means a special case was proved or claime
 | **6. Cryptography** | | **Open** | |
 | &nbsp;&nbsp;(a) | One-way functions exist | Open |  |
 | &nbsp;&nbsp;(b) | Post-quantum one-way functions exist | Open |  |
-| &nbsp;&nbsp;(c) | Post-quantum public-key encryption exists | Open |  |
+| &nbsp;&nbsp;(c) | Post-quantum public-key encryption exists | Open | Quasi-polynomial quantum attack on module lattices (Anthropic, Dec 2026) |
 | **7. Yang–Mills** | | **Open** | |
 | &nbsp;&nbsp;(a)1 | Yang–Mills mass gap | Open | Continuum theory constructed in Lean, Oct 2026 |
 | &nbsp;&nbsp;(a)2 | Nontrivial scattering | Open |  |
