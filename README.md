@@ -1,6 +1,6 @@
 # Millennium Problems 2.0
 
-A tracker for the [Millennium Problems 2.0](docs/full.md) list, released in December 2026. It has 20 problems. Most are split into parts (a), (b) and so on, and each part is tracked under its problem. Updated once a month. Notes for each month are in [progress](progress/).
+A tracker for the [Millennium Problems 2.0](docs/full.md) list, released in December 2026. It has 20 problems. Most are split into parts (a), (b) and so on, and each part is tracked under its problem. Updated once a month. Notes for each month are in [progress](progress/). Expected timelines for each part are in [forecast](forecast.md).
 
 Last update: 6 December 2026.
 
