@@ -2,11 +2,11 @@
 
 A tracker for the [Millennium Problems 2.0](docs/full.md) list, released in December 2026. It has 20 problems. Most are split into parts (a), (b) and so on, and each part is tracked under its problem. Updated once a month. Notes for each month are in [progress](progress/).
 
-Last update: December 2026 (baseline).
+Last update: 6 December 2026.
 
-Problems: 0 solved, 0 claimed, 2 with partial results, 18 open (20 in all, split into 69 parts).
+Problems: 0 solved, 0 claimed, 3 with partial results, 17 open (20 in all, split into 69 parts).
 
-Parts: 0 solved, 0 claimed, 3 partial, 66 open.
+Parts: 0 solved, 1 claimed, 3 partial, 65 open.
 
 ## Status
 
@@ -74,9 +74,9 @@ Open means no full resolution. Partial means a special case was proved or claime
 | &nbsp;&nbsp;(a) | Resolution of singularities in char p and over ℤ | Open |  |
 | &nbsp;&nbsp;(b)1 | Termination of flips | Open |  |
 | &nbsp;&nbsp;(b)2 | Abundance | Open |  |
-| **12. Classification by invariants** | | **Open** | |
+| **12. Classification by invariants** | | **Partial** | |
 | &nbsp;&nbsp;(a) | 11/8 conjecture | Open |  |
-| &nbsp;&nbsp;(b)1 | Smooth 4D Poincaré conjecture | Open |  |
+| &nbsp;&nbsp;(b)1 | Smooth 4D Poincaré conjecture | Claimed (disproof) | OpenAI preprints, 4 Dec 2026: exotic 4-spheres exist. Not yet checked by experts |
 | &nbsp;&nbsp;(b)2 | Deciding when two simply connected 4-manifolds are the same | Open |  |
 | &nbsp;&nbsp;(c)1 | Novikov conjecture | Open |  |
 | &nbsp;&nbsp;(c)2 | Farrell–Jones conjecture | Open |  |
