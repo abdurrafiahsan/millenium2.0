@@ -1,18 +1,15 @@
-# YYYY-MM
+# Month Year
 
-## Changes on the list
+## Parts that changed
 
-<!-- One entry per problem that moved. Delete this section's examples if nothing moved. -->
+Part, name. Old status to new status. What happened, who, when, with a link.
 
-**Problem N: name.** Status: Old → New.
-What happened, in one or two sentences. Source: [link]()
+## Related results that do not move a part
 
-## Nearby
-
-<!-- Results related to a problem but not on its stated parts. -->
+Part. What happened, and why it does not count.
 
 ## Original Clay problems
 
-<!-- Only if something changed. -->
+Only if something changed.
 
 ## Sources
