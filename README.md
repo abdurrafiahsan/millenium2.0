@@ -4,9 +4,9 @@ A tracker for the [Millennium Problems 2.0](docs/full.md) list, released in Dece
 
 Last update: 6 December 2026.
 
-Problems: 0 solved, 0 claimed, 3 with partial results, 17 open (20 in all, split into 69 parts).
+Problems: 0 solved, 0 claimed, 4 with partial results, 16 open (20 in all, split into 69 parts).
 
-Parts: 0 solved, 1 claimed, 3 partial, 65 open.
+Parts: 0 solved, 1 claimed, 4 partial, 64 open.
 
 ## Status
 
@@ -21,13 +21,13 @@ Open means no full resolution. Partial means a special case was proved or claime
 | &nbsp;&nbsp;(b) | Langlands reciprocity (Fontaine–Mazur–Langlands) | Open |  |
 | **2. Riemann and friends** | | **Partial** | |
 | &nbsp;&nbsp;(a) | Grand Riemann Hypothesis | Partial | Degree 1 over ℚ (RH and Dirichlet GRH), Lean-certified Nov 2026 |
-| &nbsp;&nbsp;(b)1 | L(1/2, χ) ≠ 0 for all primitive characters | Open |  |
+| &nbsp;&nbsp;(b)1 | L(1/2, χ) ≠ 0 for all primitive characters | Open | Function-field analogue for 100% of quadratic characters, Sep 2026 |
 | &nbsp;&nbsp;(b)2 | Zeros of Dirichlet L-functions are simple and never shared | Open |  |
 | &nbsp;&nbsp;(b)3 | Zero heights are linearly independent over ℚ | Open |  |
 | **3. P vs NP and beyond** | | **Open** | |
 | &nbsp;&nbsp;(a)1 | NP ⊄ P/poly | Open |  |
 | &nbsp;&nbsp;(a)2 | PromiseBPP = PromiseP | Open |  |
-| &nbsp;&nbsp;(a)3 | Exponential circuit lower bound for NP ∩ E | Open |  |
+| &nbsp;&nbsp;(a)3 | Exponential circuit lower bound for NP ∩ E | Open | ETH refuted (OpenAI, Anthropic, Oct 2026) and VP ≠ VNP claimed (Nov 2026); neither settles a part |
 | &nbsp;&nbsp;(a)4(i) | NP ≠ coNP | Open |  |
 | &nbsp;&nbsp;(a)4(ii) | No optimal proof system | Open |  |
 | &nbsp;&nbsp;(a)5 | The polynomial hierarchy is infinite | Open |  |
@@ -51,14 +51,14 @@ Open means no full resolution. Partial means a special case was proved or claime
 | &nbsp;&nbsp;(a) | One-way functions exist | Open |  |
 | &nbsp;&nbsp;(b) | Post-quantum one-way functions exist | Open |  |
 | &nbsp;&nbsp;(c) | Post-quantum public-key encryption exists | Open | Quasi-polynomial quantum attack on module lattices (Anthropic, Dec 2026) |
-| **7. Yang–Mills** | | **Open** | |
-| &nbsp;&nbsp;(a)1 | Yang–Mills mass gap | Open | Continuum theory constructed in Lean, Oct 2026 |
+| **7. Yang–Mills** | | **Partial** | |
+| &nbsp;&nbsp;(a)1 | Yang–Mills mass gap | Open | Continuum theory constructed in Lean, Oct 2026. Uniqueness of the limit disputed |
 | &nbsp;&nbsp;(a)2 | Nontrivial scattering | Open |  |
 | &nbsp;&nbsp;(a)3 | Confinement (positive string tension) | Open |  |
-| &nbsp;&nbsp;(b) | Chiral SU(5) gauge theory | Open |  |
+| &nbsp;&nbsp;(b) | Chiral SU(5) gauge theory | Partial | Existence claimed for SU(5) with fermions (OpenAI, Oct 2026). Assessments incomplete and disputed |
 | **8. Quantum gravity in AdS** | | **Open** | |
 | &nbsp;&nbsp;(a) | Scale-separated AdS₄ quantum gravity | Open |  |
-| &nbsp;&nbsp;(b) | Pure AdS₄ Einstein gravity | Open |  |
+| &nbsp;&nbsp;(b) | Pure AdS₄ Einstein gravity | Open | Related bootstrap results in AdS₃ and AdS₅ (Anthropic, Nov 2026) |
 
 ### Tier B
 
@@ -109,7 +109,7 @@ Open means no full resolution. Partial means a special case was proved or claime
 | &nbsp;&nbsp;(c)1 | Mandelbrot set is locally connected | Open |  |
 | &nbsp;&nbsp;(c)2 | Hyperbolic rational maps are dense | Open |  |
 | **18. 3D statistical mechanics** | | **Open** | |
-| &nbsp;&nbsp;(a) | 3D Ising conformal field theory | Open |  |
+| &nbsp;&nbsp;(a) | 3D Ising conformal field theory | Open | 3D percolation shown continuous at criticality (Anthropic, Sep 2026); not part of the list |
 | &nbsp;&nbsp;(b) | 3D universality | Open |  |
 | &nbsp;&nbsp;(c) | 3D spin-glass phase | Open |  |
 
@@ -134,4 +134,4 @@ Open means no full resolution. Partial means a special case was proved or claime
 
 ## Rules for updates
 
-A result counts only if it settles a part as stated in the list, or a special case of it. Anything related but off target goes in the month's notes, not the table. A claim stays "Claimed" until it has been checked independently, by Lean and by experts.
+A result counts only if it settles a part as stated in the list, or a special case of it. Anything related but off target goes in the month's notes, not the table. A claim stays "Claimed" until it has been checked independently, by Lean and by experts. Claims are counted only when they come from recognized researchers or AI labs, or arrive with a formal proof that experts are examining. Unvetted preprints are noted in the monthly file but do not move a status.
