@@ -18,9 +18,9 @@ Open means no full resolution. Partial means a special case was proved or claime
 | --- | --- | --- | --- | --- |
 | **1. Langlands** | | **Open** | | |
 | &nbsp;&nbsp;(a) | Langlands functoriality | Open |  |  |
-| &nbsp;&nbsp;(b) | Langlands reciprocity (Fontaine–Mazur–Langlands) | Open |  |  |
+| &nbsp;&nbsp;(b) | Langlands reciprocity (Fontaine–Mazur–Langlands) | Open | Artin's holomorphy conjecture claimed with a new proof (Alpöge, 7 Dec 2026); automorphy of Artin representations only expected, not claimed | [Raw Story](https://www.rawstory.com/number-theory/) |
 | **2. Riemann and friends** | | **Partial** | | |
-| &nbsp;&nbsp;(a) | Grand Riemann Hypothesis | Partial | Degree 1 over ℚ (RH and Dirichlet GRH), Lean-certified Nov 2026 | [Quanta](https://www.quantamagazine.org/update/169569/), [Rubinstein](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/) |
+| &nbsp;&nbsp;(a) | Grand Riemann Hypothesis | Partial | Degree 1 over ℚ (RH and Dirichlet GRH), Lean-certified Nov 2026. New proof of ERH for Dedekind zeta functions claimed 7 Dec; RH for elliptic curves over ℚ described as a line he believes works, not claimed | [Quanta](https://www.quantamagazine.org/update/169569/), [Rubinstein](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/) |
 | &nbsp;&nbsp;(b)1 | L(1/2, χ) ≠ 0 for all primitive characters | Open | Function-field analogue for 100% of quadratic characters, Sep 2026 | [arXiv](https://arxiv.org/abs/2609.11855) |
 | &nbsp;&nbsp;(b)2 | Zeros of Dirichlet L-functions are simple and never shared | Open |  |  |
 | &nbsp;&nbsp;(b)3 | Zero heights are linearly independent over ℚ | Open |  |  |
@@ -42,10 +42,10 @@ Open means no full resolution. Partial means a special case was proved or claime
 | &nbsp;&nbsp;(a) | Hodge conjecture | Partial | CM abelian varieties, claimed Oct 2026, under audit | [openai/math](https://github.com/openai/math), [FT via FourWeekMBA](https://fourweekmba.com/ai-openais-ai-hodge-proof-is-still-unverified-ft-reports/) |
 | &nbsp;&nbsp;(b) | Tate conjecture and Frobenius semisimplicity | Partial | Abelian fourfolds over finite fields (Broe, Aug 2026); all abelian varieties claimed (OpenAI, Oct 2026) | [arXiv](https://arxiv.org/abs/2608.28651), [Wikipedia](https://en.wikipedia.org/wiki/Tate_conjecture) |
 | **5. Rational points** | | **Partial** | | |
-| &nbsp;&nbsp;(a) | Uniformly computable effective abc | Claimed | Announced 7 Dec 2026 (Alpöge and a colleague, with Claude). Proofs not released; whether the constant is computable is still to be checked | [Raw Story](https://www.rawstory.com/number-theory/), [explainx](https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026) |
+| &nbsp;&nbsp;(a) | Uniformly computable effective abc | Claimed | Announced 7 Dec 2026 (Alpöge and a colleague, with Claude) as uniform over number fields and optimal to first order. Proofs not released; whether the constant is computable is still to be checked | [Raw Story](https://www.rawstory.com/number-theory/), [explainx](https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026) |
 | &nbsp;&nbsp;(b)1 | Bloch–Kato for modular forms | Open |  |  |
 | &nbsp;&nbsp;(b)2 | Birch–Swinnerton-Dyer in full | Open |  |  |
-| &nbsp;&nbsp;(c) | Bombieri–Lang | Claimed | Follows from the announced Vojta result, if that result is fully general | [Raw Story](https://www.rawstory.com/number-theory/), [explainx](https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026) |
+| &nbsp;&nbsp;(c) | Bombieri–Lang | Claimed | Named in the 7 Dec announcement as part of the Vojta result. Proofs not released | [Raw Story](https://www.rawstory.com/number-theory/), [explainx](https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026) |
 | &nbsp;&nbsp;(d) | Vojta's main conjecture | Claimed | Announced 7 Dec 2026 with abc. Proofs not released; generality still to be checked | [Raw Story](https://www.rawstory.com/number-theory/), [explainx](https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026) |
 | **6. Cryptography** | | **Open** | | |
 | &nbsp;&nbsp;(a) | One-way functions exist | Open |  |  |
