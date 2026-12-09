@@ -2,11 +2,11 @@
 
 A tracker for the [Millennium Problems 2.0](docs/full.md) list, released in December 2026. It has 20 problems. Most are split into parts (a), (b) and so on, and each part is tracked under its problem. Updated once a month. Notes for each month are in [progress](progress/). Expected timelines for each part are in [forecast](forecast.md).
 
-Last update: 6 December 2026.
+Last update: 9 December 2026.
 
-Problems: 0 solved, 0 claimed, 4 with partial results, 16 open (20 in all, split into 69 parts).
+Problems: 0 solved, 0 claimed, 5 with partial results, 15 open (20 in all, split into 69 parts).
 
-Parts: 0 solved, 1 claimed, 4 partial, 64 open.
+Parts: 0 solved, 1 claimed, 6 partial, 62 open.
 
 ## Status
 
@@ -41,12 +41,12 @@ Open means no full resolution. Partial means a special case was proved or claime
 | **4. Hodge and Tate** | | **Partial** | | |
 | &nbsp;&nbsp;(a) | Hodge conjecture | Partial | CM abelian varieties, claimed Oct 2026, under audit | [openai/math](https://github.com/openai/math), [FT via FourWeekMBA](https://fourweekmba.com/ai-openais-ai-hodge-proof-is-still-unverified-ft-reports/) |
 | &nbsp;&nbsp;(b) | Tate conjecture and Frobenius semisimplicity | Partial | Abelian fourfolds over finite fields (Broe, Aug 2026); all abelian varieties claimed (OpenAI, Oct 2026) | [arXiv](https://arxiv.org/abs/2608.28651), [Wikipedia](https://en.wikipedia.org/wiki/Tate_conjecture) |
-| **5. Rational points** | | **Open** | | |
-| &nbsp;&nbsp;(a) | Uniformly computable effective abc | Open |  |  |
+| **5. Rational points** | | **Partial** | | |
+| &nbsp;&nbsp;(a) | Uniformly computable effective abc | Partial | abc over number fields announced (Alpöge and a colleague, with Claude, 7 Dec 2026). Proofs not released; unclear if the constant is computable | [Raw Story](https://www.rawstory.com/number-theory/), [explainx](https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026) |
 | &nbsp;&nbsp;(b)1 | Bloch–Kato for modular forms | Open |  |  |
 | &nbsp;&nbsp;(b)2 | Birch–Swinnerton-Dyer in full | Open |  |  |
-| &nbsp;&nbsp;(c) | Bombieri–Lang | Open |  |  |
-| &nbsp;&nbsp;(d) | Vojta's main conjecture | Open |  |  |
+| &nbsp;&nbsp;(c) | Bombieri–Lang | Open | Would follow if the announced Vojta result is fully general | [Raw Story](https://www.rawstory.com/number-theory/), [explainx](https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026) |
+| &nbsp;&nbsp;(d) | Vojta's main conjecture | Partial | Announced 7 Dec 2026 with abc; generality not yet known, proofs not released | [Raw Story](https://www.rawstory.com/number-theory/), [explainx](https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026) |
 | **6. Cryptography** | | **Open** | | |
 | &nbsp;&nbsp;(a) | One-way functions exist | Open |  |  |
 | &nbsp;&nbsp;(b) | Post-quantum one-way functions exist | Open |  |  |
