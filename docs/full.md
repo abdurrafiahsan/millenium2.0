@@ -29,7 +29,7 @@ This list proposes **eighteen successor problems in Part I** spanning pure mathe
 
 Tiers are a judgment, not a theorem: difficulty across fields cannot be compared rigorously. Placement weighs breadth of downstream consequences first, then the depth of the barrier.
 
-**AI outlook.** Each entry also gives an editorial estimate of when AI-assisted work could fully resolve it, meaning a proof or disproof of every part that passes Lean kernel checking and survives expert audit. The estimates are calibrated to the pace of 2026, not to the historical pace of mathematics. In a single year, AI-assisted teams produced a Lean-certified proof of the Riemann Hypothesis after roughly 41 days of work, finite-time blowup constructions for Navier–Stokes, and a Lean construction of continuum Yang–Mills. Forecasts made before that year, such as the [Metaculus](https://www.metaculus.com/questions/28536/when-will-ai-solve-a-millennium-problem) community's early-to-mid-2030s median for an AI solving one of the original seven Clay problems, now look conservative. The windows weigh three things: whether a concrete technical entry point exists (such problems can now fall within months), whether known barriers block every current method (these resist compute as much as cleverness), and whether a disproof by explicit construction is plausible (searches find counterexamples faster than they build theories). They are judgment calls, not forecasts with error bars, and the main uncertainty is in the direction of faster. Where an entry was revised on 6 December 2026, it says so. December 2026 already showed that a credible claim and an accepted result run on very different clocks: the Riemann proof is Lean-certified but not yet humanly understood, and the CM Hodge claim was still unverified two months after release. The windows below date full resolution, meaning acceptance; first credible claims can arrive years earlier. The [tracker](../README.md) keeps a separate forecast for claims.
+**AI outlook.** Each entry also gives an editorial estimate of when AI-assisted work could fully resolve it, meaning a proof or disproof of every part that passes Lean kernel checking and survives expert audit. The estimates were revised on 9 December 2026 to treat AI capability, not any one research group, as the driving variable. In 2026 alone, AI-assisted work produced a Lean-certified proof of the Riemann Hypothesis, finite-time blowup constructions for Navier–Stokes, a Lean construction of continuum Yang–Mills, claimed exotic four-spheres, and an announced proof of abc and Vojta's conjecture, and next year will bring more labs, more researchers and stronger models aimed at problems like these. The windows weigh three things: whether a concrete technical entry point exists (such problems now fall within months), whether known barriers block every current method (these resist compute as much as cleverness), and whether a disproof by explicit construction is plausible. They date acceptance, not first claims, which in 2026 often arrived years earlier; the [tracker](../README.md) keeps a separate claim forecast with three scenarios. They are judgment calls, not forecasts with error bars, and the main uncertainty is in the direction of faster.
 
 Each entry follows Clay's format (background, statement, significance) and adds an **expected answer**. Most answers are ones experts would bet on, so each problem's value lies mainly in the methods a proof would force.
 
@@ -72,7 +72,7 @@ It is a master key for a field rather than a single lock.
 
 **Expected answer:** both parts true. Almost no one doubts either part.
 
-**AI outlook (December 2026 estimate):** 2030–2040. The geometric version already fell in 2024, and 2026 showed AI-assisted search turning a single entry point into a full proof within weeks. Further functoriality cases, such as symmetric powers over number fields, are likely within a few years; the general statements still need a number-field analogue of the geometric method, which sets the outer edge of the window.
+**AI outlook (revised 9 December 2026):** 2028–2035. The geometric version fell in 2024. In December 2026 Alpöge announced new proofs of the Artin and Dedekind holomorphy conjectures and said he expects automorphy of Artin representations through a converse theorem; these are corners of (b), not the whole. The general statements still need a number-field analogue of the geometric method, but with several labs now running long autonomous research programs, that looks like a question of years rather than decades.
 
 ---
 
@@ -114,7 +114,7 @@ where $\mathfrak{a}_\chi \in \{0, 1\}$ satisfies $\chi(-1) = (-1)^{\mathfrak{a}_
 
 **Expected answer:** both parts true.
 
-**AI outlook (revised 6 December 2026):** (a) 2027–2029; (b) 2035–2045. Alpöge's note says the Claude-assisted search found the argument in about 41 days (October 6 to November 16, 2026) and that the method proves GRH; the certified Lean checks cover the Riemann Hypothesis and GRH for Dirichlet $L$-functions, the degree-1 case over $\mathbb{Q}$. If the method extends to $\mathrm{GL}_n$ over number fields, (a) could follow within months to a few years. Part (b) concerns whether the zeros are related to each other, which the method does not touch, so it needs a second breakthrough.
+**AI outlook (revised 9 December 2026):** (a) 2027–2028; (b) 2030–2040. The degree-1 case over $\mathbb{Q}$ is Lean-certified, a new proof of ERH for Dedekind zeta functions was announced on 7 December 2026, and Alpöge reports a line toward RH for motives that he believes works for elliptic curves over $\mathbb{Q}$. If it extends to $\mathrm{GL}_n$ over number fields, (a) could be claimed within months. Part (b) asks whether zeros are related to each other, which the method does not touch. It needs a second idea, though AI-scale exploration has repeatedly found second ideas sooner than expected.
 
 ---
 
@@ -154,7 +154,7 @@ Like Problem 6, every separation here is simultaneously obstructed by relativiza
 
 **Expected answer:** (a.1, a.2, a.4(i), a.5, b.1) true; (a.3, a.4(ii), b.2) probably true.
 
-**AI outlook (revised 6 December 2026):** 2032–2045 (earliest part: (a.2), 2028–2032). This is the one area where the 2026 pace may not transfer: relativization, natural proofs and algebrization rule out whole families of arguments, for machines as much as for people. Derandomization (a.2) is the most plausible early rung. Even so, AI-guided exploration of unconventional proof strategies at scale is exactly what could find a route around the barriers, so the window is far shorter than the field's 50-year history suggests. The window was moved earlier after October and November 2026, when OpenAI and Anthropic refuted the Exponential Time Hypothesis and both claimed $\mathrm{VP} \neq \mathrm{VNP}$. Neither crosses the three barriers, so the shift is modest.
+**AI outlook (revised 9 December 2026):** 2029–2040 (earliest part: (a.2), 2027–2030). Relativization, natural proofs and algebrization still rule out whole families of arguments, for machines as much as for people. But 2026 brought the refutation of the Exponential Time Hypothesis and claimed proofs of $\mathrm{VP} \neq \mathrm{VNP}$, and Scott Aaronson now says a proof of $\mathrm{P} \neq \mathrm{NP}$ may not be far off. Derandomization (a.2) remains the likeliest first rung. The barrier-bound separations, with (b.2), are likely among the last parts of the whole list to fall.
 
 ---
 
@@ -191,7 +191,7 @@ By Milne (1999), the rational Hodge conjecture for CM abelian varieties over $\m
 
 **Expected answer:** (a) probably true, though expert confidence is notably lower than on most entries here; (b) true, including semisimplicity.
 
-**AI outlook (revised 6 December 2026):** 2030–2040 (special cases: already arriving in 2026). Special cases are moving fast: Tate for abelian fourfolds (August 2026), a claimed Tate proof for all abelian varieties over finite fields and a claimed Hodge proof for CM abelian varieties (both October 2026). Automation should extend these families quickly. The general statement needs a way to manufacture algebraic cycles from Hodge classes; if (a) is false, a computer search for a transcendental class could settle it sooner.
+**AI outlook (revised 9 December 2026):** 2028–2035 (special cases: already arriving). Tate is proved for abelian fourfolds and claimed for all abelian varieties over finite fields, and Hodge is claimed for CM abelian varieties, all in 2026. Extending these to all varieties needs a way to manufacture algebraic cycles from Hodge or Tate classes. If (a) is false, a search for a transcendental class could settle it sooner.
 
 ---
 
@@ -250,7 +250,7 @@ $$m_S(D, x) + h_{K_X}(x) \le \varepsilon\, h_A(x) + C \qquad \text{for all } x \
 
 **Expected answer:** (a, b, c) true; (d) probably true.
 
-**AI outlook (December 2026 estimate):** 2030–2040. Rank-2 cases of BSD, central-point cases of Bloch–Kato of analytic rank $\le 1$ in higher weight, and effective bounds for special surfaces are natural targets for AI-scale Euler-system and $p$-adic computation within a few years. Uniformly computable abc, Vojta's inequality, Bloch–Kato at central analytic rank $\ge 2$ (where no known Euler system produces more than one independent class) and at non-critical integers (where it meets Beilinson's conjectures) need new ideas, and abc's contested history shows that verification, now handled by Lean, was the old bottleneck.
+**AI outlook (revised 9 December 2026):** 2027–2030. On 7 December 2026 Alpöge and a colleague announced, with Claude, uniform abc over number fields, effective Roth and Mordell, and Vojta's conjecture with Bombieri–Lang. Only Lean statements are public so far. If the proofs compile and match the statements here, (a), (c) and (d) could be accepted within a year or two. Part (b) is in the same circle of ideas: rank-2 BSD and central Bloch–Kato of analytic rank $\le 1$ are the natural next targets, while Bloch–Kato at rank $\ge 2$ and at non-critical integers needs new Euler-system ideas.
 
 ---
 
@@ -292,7 +292,7 @@ where both probabilities are taken jointly over $(pk, sk) \leftarrow \mathrm{Key
 
 **Expected answer:** all three parts true.
 
-**AI outlook (December 2026 estimate):** 2035–2050. Proving (a) already implies $\mathrm{P} \neq \mathrm{NP}$, so this problem inherits the barriers of Problem 3 and resolves on a similar timescale. Expect AI to first sharpen the picture from the attack side, by breaking or strengthening candidate assumptions such as lattice problems.
+**AI outlook (revised 9 December 2026):** 2030–2042. Proving (a) already implies $\mathrm{P} \neq \mathrm{NP}$, so this problem inherits the barriers of Problem 3. AI has so far moved the attack side faster, with a quasi-polynomial quantum algorithm for structured lattices in 2026. A proof of (c) needs both a lower-bound breakthrough and a scheme that survives quantum attack, so it is likely to trail Problem 3 slightly.
 
 ---
 
@@ -328,7 +328,7 @@ and whose connected four-point functions do not vanish.
 
 **Expected answer:** both parts true.
 
-**AI outlook (revised 6 December 2026):** (a) 2028–2033; (b) 2028–2033. The October 2026 Lean construction of the continuum limit gives (a) a formal foundation to build on, and the mass gap is now the natural next target for the teams that built it. Part (b) was moved earlier: OpenAI's October 2026 release claims existence of the SU(5) theory with three generations, built from overlap fermions on the lattice. The claim is disputed and its assessments are incomplete, and (b) still asks for every generation count from 1 to 13 and for specific properties, but the missing method is no longer the bottleneck.
+**AI outlook (revised 9 December 2026):** (a) 2027–2030; (b) 2027–2030. The continuum Yang–Mills theory was constructed in Lean in October 2026, and existence of the chiral $\mathrm{SU}(5)$ theory was claimed at the same time, though its assessments are incomplete and disputed. The mass gap and confinement are now the obvious next targets for teams that already have the machinery, and the remaining generation counts in (b) are extensions rather than new methods.
 
 ---
 
@@ -366,7 +366,7 @@ $$\lim_{k \to \infty} G_N^{(k)} \log \operatorname{Tr}_{\mathcal{H}_k}\!\big(e^{
 
 **Expected answer:** genuinely open; (b) is widely suspected false by string theorists, while (a) is sharply contested between non-supersymmetric flux compactifications and Swampland scale-separation conjectures.
 
-**AI outlook (December 2026 estimate):** 2030–2040 (a bootstrap no-go for (b): possibly 2027–2032). Rigorous conformal bootstrap with interval arithmetic is ideally suited to AI-scale computation, so a no-go result for pure gravity (b) may come first. A positive construction of either part would require building a new family of 3D conformal field theories.
+**AI outlook (revised 9 December 2026):** 2028–2036 (a bootstrap no-go for (b): 2027–2029). Rigorous conformal bootstrap with interval arithmetic suits AI-scale computation, and Anthropic reported bootstrap results in $\mathrm{AdS}_3$ and $\mathrm{AdS}_5$ in November 2026, so a no-go for pure gravity could come quickly. A positive answer to (a) requires building a new family of 3D conformal field theories, or proving the scale-separation conjecture outright.
 
 ---
 
@@ -413,7 +413,7 @@ and $r(N) \ge 1$ for every even integer $N \ge 4$.
 
 **Expected answer:** both parts true.
 
-**AI outlook (December 2026 estimate):** 2028–2035. AI systems lowered the bounded-gap record to 186 in 2026, and the RH result shows that long-standing analytic barriers can fall abruptly. The parity barrier still needs a conceptual break rather than better sieve optimization; once it exists, AI could carry it through all polynomial patterns quickly.
+**AI outlook (revised 9 December 2026):** 2027–2032. AI systems cut the bounded-gap record to 186 in 2026. Both parts are blocked by the parity barrier, which needs a conceptual break rather than better sieve optimization. The 2026 number-theory results show that such breaks now arrive in clusters; once one exists, carrying it through every polynomial pattern is the kind of work AI does quickly.
 
 ---
 
@@ -449,7 +449,7 @@ is **injective** (equivalently, injective on the localized ring $\widetilde{\mat
 
 **Expected answer:** both parts true.
 
-**AI outlook (December 2026 estimate):** 2035–2045 (new irrationality results: 2027–2032). AI-driven searches are likely to produce new irrationality proofs for individual constants soon, as Apéry did for $\zeta(3)$. Schanuel and the period conjecture require ruling out infinitely many relations at once, a different kind of argument with no current entry point.
+**AI outlook (revised 9 December 2026):** 2030–2040 (new irrationality results: 2027–2029). AI-driven searches should produce new irrationality proofs for individual constants soon. Schanuel and the period conjecture require ruling out infinitely many relations at once, and no current method has an entry point. This is one of the problems most likely to outlast a general rise in AI capability.
 
 ---
 
@@ -481,7 +481,7 @@ Yet two monumental barriers halt the global theory in dimension $\ge 4$:
 
 **Expected answer:** both parts true.
 
-**AI outlook (December 2026 estimate):** 2027–2033. Resolution in dimension 4 in positive characteristic and termination of flips in dimension 4 involve long, structured case analyses, the kind of work AI-plus-Lean now handles at scale. These are among the likeliest parts of the whole list to fall first; all dimensions need new invariants and sit at the end of the window.
+**AI outlook (revised 9 December 2026):** 2027–2030. Resolution in dimension 4 in positive characteristic and termination of flips in dimension 4 are long, structured case analyses, the kind of work AI with Lean now handles at scale. The general case needs new invariants, but the gap between dimension 4 and all dimensions is the kind that sustained autonomous research narrows quickly.
 
 ---
 
@@ -546,7 +546,7 @@ is an isomorphism (Rosenberg–Schochet, 1987; Blackadar, *K-Theory for Operator
 
 **Expected answer:** (a, c.1, d.1, d.2) probably true; (b) genuinely unknown; (c.2) open for general exotic finitely presented groups (such as Gromov monsters).
 
-**AI outlook (revised 6 December 2026):** 2030–2040 overall; (b.1) claimed false in December 2026; (b.2) 2035–2045. On 4 December 2026 OpenAI claimed exotic four-spheres, sooner than this entry first predicted; expert checking is pending. If the claim holds, (b.2) gets harder, because an algorithm must then separate exotic spheres from the standard one. A proof, the 11/8 bound and an algorithmic classification need new invariants; Novikov will likely come before full Farrell–Jones, which may fail for exotic groups. The UCT (d.2) has been reduced to crossed products by finite cyclic groups, a concrete target for AI-scale structural search, while an explicit non-UCT nuclear algebra, if one exists, would settle it at once.
+**AI outlook (revised 9 December 2026):** 2028–2035; (b.1) claimed false on 4 December 2026; (b.2) 2030–2040. OpenAI claimed exotic four-spheres through Khovanov homology and nonabelian monopoles, and expert checking is pending. If the claim holds, (b.2) gets harder, because an algorithm must then separate exotic spheres from the standard one, or be proved impossible. Novikov will likely precede full Farrell–Jones, which may fail for exotic groups. The UCT (d.2) has been reduced to crossed products by finite cyclic groups, a concrete target for AI-scale structural search, and the 11/8 bound is a natural target for equivariant stable homotopy computation.
 
 ---
 
@@ -581,7 +581,7 @@ equipped with the weighted $C^\infty$ Fréchet topology defined by these supremu
 
 **Expected answer:** both parts probably true in the stated topology.
 
-**AI outlook (December 2026 estimate):** 2032–2040. The 2026 Navier–Stokes blowup constructions show that AI can now drive large computer-assisted PDE arguments. Generic large-data Einstein evolution is harder still, because it needs control over every typical collapse rather than one engineered example.
+**AI outlook (revised 9 December 2026):** 2029–2036. The 2026 Navier–Stokes constructions show that AI can now drive large computer-assisted PDE arguments. Generic large-data Einstein evolution needs control over every typical collapse rather than one engineered example, which is harder, but it is a structured programme that sustained AI effort can push through.
 
 ---
 
@@ -638,7 +638,7 @@ $$\zeta_2^- \le \liminf_{\Lambda \to +\infty} \liminf_{\nu \to 0^+} \inf_{\mu_\n
 
 **Expected answer:** (a) open; (b, c) true.
 
-**AI outlook (December 2026 estimate):** 2030–2040. AI-assisted teams constructed special Navier–Stokes singularities in 2026. Generic regularity and the statistical laws of turbulence need the opposite, control over all typical flows and all scales at once, but the same teams and tools are now pointed at exactly that. The $4/5$ law (b) is the likeliest first part.
+**AI outlook (revised 9 December 2026):** 2028–2035. AI-assisted teams constructed special Navier–Stokes singularities in 2026. Generic regularity and the statistical laws of turbulence need control over all typical flows and all scales at once, and the same teams and tools are now pointed there. The $4/5$ law (b) is the likeliest first part.
 
 ---
 
@@ -697,7 +697,7 @@ $$\liminf_{L \to \infty} \frac{1}{L^4} \sum_{x, y \in \Lambda_L} \omega_{L, N_L}
 
 **Expected answer:** (a, b) true; (c) genuinely open, leaning true for some $t' \neq 0$.
 
-**AI outlook (December 2026 estimate):** (b) 2028–2035; (a) 2032–2042; (c) 2035–2050. Recent BEC results in scaling limits give (b) a path that AI-scale analysis can push toward fixed density. Crystallization at positive temperature first needs the 3D ground state, a Kepler-type problem well suited to computer-assisted proof, plus a new way to control continuous symmetry breaking. Part (c) faces the fermion sign problem that limits even numerical simulation; the most plausible entry point is a rigorous weak-coupling renormalization-group proof of the Kohn–Luttinger pairing mechanism, a long but structured analysis that AI could carry.
+**AI outlook (revised 9 December 2026):** (b) 2027–2031; (a) 2029–2037; (c) 2030–2042. Recent condensation results in scaling limits give (b) a path that AI-scale analysis can push to fixed density, and Anthropic's 2026 proof that 3D percolation is continuous shows that AI can now handle hard 3D statistical mechanics. Crystallization at positive temperature first needs the 3D ground state. Part (c) faces the fermion sign problem; the likeliest route is a rigorous weak-coupling renormalization-group proof of the Kohn–Luttinger mechanism, long but structured.
 
 ---
 
@@ -731,7 +731,7 @@ The promise is that the lowest eigenvalue $\lambda_{\min}(H)$ satisfies either $
 
 **Expected answer:** (a) true; (b) genuinely open, leaning slightly toward true after NLTS (2022).
 
-**AI outlook (December 2026 estimate):** (b) 2028–2035; (a) 2035–2050. Quantum PCP (b) is a construction problem in quantum error-correcting codes, where AI search over code families is already productive. An unconditional proof of (a) would imply $\mathrm{P} \neq \mathrm{PSPACE}$, so it shares the barriers and the timescale of Problem 3.
+**AI outlook (revised 9 December 2026):** (b) 2027–2031; (a) 2030–2042. Quantum PCP (b) is a construction problem in quantum error-correcting codes, where AI search over code families is already productive. An unconditional proof of (a) implies $\mathrm{P} \neq \mathrm{PSPACE}$, so it shares the barriers and the timescale of Problem 3.
 
 ---
 
@@ -774,7 +774,7 @@ $$\liminf_{\substack{n \in \mathbb{Z}_{>0} \\ n \to \infty}} n\,\|n\alpha\|\,\|n
 
 **Expected answer:** (a, b, c.2) true; (c.1) probably true.
 
-**AI outlook (December 2026 estimate):** 2028–2035. Renormalization arguments for the Mandelbrot set and positive-entropy estimates in (a) rest on long computer-assisted bounds, a core strength of AI-plus-interval-arithmetic, and the large-parameter case already fell in 2026. The zero-entropy rigidity cases in (b) are likely last.
+**AI outlook (revised 9 December 2026):** 2027–2031. Renormalization arguments for the Mandelbrot set and positive-entropy estimates in (a) rest on long computer-assisted bounds, a core strength of AI with interval arithmetic, and the large-parameter case of (a) fell in 2026. The zero-entropy rigidity cases in (b) are likely last.
 
 ---
 
@@ -814,7 +814,7 @@ $$\inf_{x \in \mathbb{Z}^3}\ \liminf_{L \to \infty}\ \mathbb{E}\big[\langle \sig
 
 **Expected answer:** all three parts true.
 
-**AI outlook (December 2026 estimate):** (a, b) 2032–2042; (c) 2035–2050. Rigorous bootstrap bounds may pin down the scaling dimensions with certainty within a few years. Constructing the continuum theory and proving universality needs a non-perturbative method for three dimensions that does not yet exist. Part (c) is further out: there is no proof of a spin-glass phase in any finite dimension, and frustration blocks the contour, correlation-inequality and reflection-positivity tools that work for ferromagnets.
+**AI outlook (revised 9 December 2026):** (a, b) 2028–2036; (c) 2030–2040. Anthropic's 2026 proof that 3D percolation is continuous at criticality is the strongest sign yet that dimension three is no longer a blind spot. Rigorous bootstrap bounds may fix the Ising scaling dimensions soon, but constructing the continuum theory and proving universality still needs a non-perturbative 3D method. Part (c) has no proof of a spin-glass phase in any finite dimension, and frustration blocks every ferromagnet tool.
 
 ---
 
@@ -822,24 +822,24 @@ $$\inf_{x \in \mathbb{Z}^3}\ \liminf_{L \to \infty}\ \mathbb{E}\big[\langle \sig
 
 | # | Tier | Problem | Field | Expected answer | AI window and why |
 | --- | --- | --- | --- | --- | --- |
-| 1 | S | Langlands functoriality and reciprocity | Number theory & representation theory | True (both parts) | 2030–2040: geometric version fell in 2024; number-field analogue still needed |
-| 2 | S | Automorphic zeros: Grand Riemann and Grand Simplicity | Analytic number theory | True (both parts; $n = 1$ GRH over $\mathbb{Q}$ has a Lean proof) | (a) 2027–29: 41-day RH method may extend to all degrees; (b) 2035–45: no method for relations between zeros |
-| 3 | S | $\mathrm{NP} \not\subseteq \mathrm{P/poly}$, $\mathrm{PromiseBPP} = \mathrm{PromiseP}$, exponential circuit hardness of $\mathrm{NP} \cap \mathrm{E}$, $\mathrm{NP} \neq \mathrm{coNP}$ & proof optimality, infinite $\mathrm{PH}$, $\mathrm{BPP} \subsetneq \mathrm{BQP}$, and $\mathrm{BQP} \not\subseteq \mathrm{PH}$ | Theoretical computer science (complexity) | (a.1, a.2, a.4(i), a.5, b.1) True; (a.3, a.4(ii), b.2) probably true | 2032–2045: barriers still block whole families of proofs, but ETH and VP ≠ VNP fell in 2026 |
-| 4 | A | Motives: Hodge and Tate in characteristic $p$ | Algebraic geometry | (a) Probably true; (b) true | 2030–2040: Tate for abelian varieties and Hodge for CM ones already claimed in 2026 |
-| 5 | A | Rational points on varieties: effective $abc$, Bloch–Kato for modular forms with full BSD, Bombieri–Lang, and Vojta | Arithmetic geometry | (a, b, c) True; (d) probably true | 2030–2040: rank-2 BSD and rank-$\le 1$ Bloch–Kato within reach; abc, Vojta and Bloch–Kato at rank $\ge 2$ or non-critical points need new ideas |
-| 6 | A | Classical & post-quantum OWFs and post-quantum PKE | Theoretical computer science (cryptography) | True (all three parts) | 2035–2050: implies P ≠ NP, so it shares Problem 3's barriers |
-| 7 | A | 4D Yang–Mills confinement and continuum chiral $\mathrm{SU}(5)$ gauge theory | Mathematical physics (QFT) | True (both parts; pure YM UV scaling limit has a Lean proof) | (a) 2028–33: builds on the 2026 Lean continuum construction; (b) 2028–33: SU(5) existence claimed in 2026, disputed |
-| 8 | A | 4D quantum gravity via $\mathrm{AdS}_4/\mathrm{CFT}_3$ | Mathematical physics (quantum gravity & CFT) | Open (both parts contested) | 2030–2040: rigorous bootstrap suits AI compute; a no-go for (b) may come first |
-| 9 | B | Prime patterns: Bateman–Horn and quantitative Goldbach | Analytic & additive number theory | True (both parts) | 2028–2035: gap record already cut by AI; parity barrier needs one conceptual break |
-| 10 | B | Transcendental numbers: Schanuel and Kontsevich–Zagier periods | Transcendental number theory & geometry | True (both parts) | 2035–2045: must rule out infinitely many relations at once; no entry point |
-| 11 | B | Char-$p$/mixed resolution of singularities, flip termination, and abundance | Birational & algebraic geometry | True (both parts) | 2027–2033: long structured case analyses, ideal for AI plus Lean |
-| 12 | B | Classification by invariants: smooth $4$-manifolds ($11/8$, $\mathcal{S}_4$ & decidability), Novikov/Farrell–Jones, quasidiagonality and the UCT | Differential & geometric topology; operator algebras | (a, c.1, d) Probably true; (b, c.2) open | 2030–2040: (b.1) claimed false Dec 2026; (b.2) 2035–45; the rest need new invariants |
-| 13 | B | Cosmic censorship for vacuum Einstein equations | Gravitational physics & geometric PDE | Probably true (both parts) | 2032–2040: harder than the 2026 PDE constructions, which built one example, not all typical ones |
-| 14 | B | 3D fluid dynamics & turbulence: generic Navier–Stokes, $4/5$ law, and intermittency | PDEs, probability & fluid dynamics | (a) Open; (b, c) true | 2030–2040: 2026 teams built special singular flows; generic control is the next target |
-| 15 | B | Condensed matter: 3D crystallization, dilute Bose–Einstein condensation, and Hubbard-model $d$-wave superconductivity | Mathematical physics (statistical mechanics) | (a, b) True; (c) open, leaning true | (b) 2028–35: scaling-limit results extend toward fixed density; (a) 2032–42: needs the 3D ground state first; (c) 2035–50: fermion sign problem, weak-coupling route |
-| 16 | C | Quantum proofs: $\mathrm{QCMA} \subsetneq \mathrm{QMA}$ and Quantum PCP | Quantum complexity & many-body physics | (a) True; (b) open (leaning true) | (b) 2028–35: code-construction search; (a) 2035–50: implies P ≠ PSPACE |
-| 17 | C | Deterministic dynamics: near-integrable twist chaos, Furstenberg–Littlewood–Margulis, and MLC/Fatou | Dynamical systems & ergodic theory | (a, b, c.2) True; (c.1) probably true | 2028–2035: rests on computer-assisted bounds; large-parameter case fell in 2026 |
-| 18 | C | 3D statistical mechanics: Ising conformal invariance, universality, and the spin-glass phase | Probability & statistical mechanics | True (all three parts) | (a, b) 2032–42: bootstrap may fix the numbers soon, but the 3D construction has no method yet; (c) 2035–50: frustration blocks every ferromagnet tool |
+| 1 | S | Langlands functoriality and reciprocity | Number theory & representation theory | True (both parts) | 2028–2035: geometric version fell in 2024; Artin and Dedekind claimed Dec 2026 |
+| 2 | S | Automorphic zeros: Grand Riemann and Grand Simplicity | Analytic number theory | True (both parts; $n = 1$ GRH over $\mathbb{Q}$ has a Lean proof) | (a) 2027–28: ERH claimed, RH for elliptic curves in sight; (b) 2030–40: no method for relations between zeros |
+| 3 | S | $\mathrm{NP} \not\subseteq \mathrm{P/poly}$, $\mathrm{PromiseBPP} = \mathrm{PromiseP}$, exponential circuit hardness of $\mathrm{NP} \cap \mathrm{E}$, $\mathrm{NP} \neq \mathrm{coNP}$ & proof optimality, infinite $\mathrm{PH}$, $\mathrm{BPP} \subsetneq \mathrm{BQP}$, and $\mathrm{BQP} \not\subseteq \mathrm{PH}$ | Theoretical computer science (complexity) | (a.1, a.2, a.4(i), a.5, b.1) True; (a.3, a.4(ii), b.2) probably true | 2029–2040: barriers still stand, but ETH and VP ≠ VNP fell in 2026 |
+| 4 | A | Motives: Hodge and Tate in characteristic $p$ | Algebraic geometry | (a) Probably true; (b) true | 2028–2035: Tate for abelian varieties and Hodge for CM ones claimed in 2026 |
+| 5 | A | Rational points on varieties: effective $abc$, Bloch–Kato for modular forms with full BSD, Bombieri–Lang, and Vojta | Arithmetic geometry | (a, b, c) True; (d) probably true | 2027–2030: abc, Vojta and Bombieri–Lang announced Dec 2026; BSD next |
+| 6 | A | Classical & post-quantum OWFs and post-quantum PKE | Theoretical computer science (cryptography) | True (all three parts) | 2030–2042: implies P ≠ NP, so it shares Problem 3's barriers |
+| 7 | A | 4D Yang–Mills confinement and continuum chiral $\mathrm{SU}(5)$ gauge theory | Mathematical physics (QFT) | True (both parts; pure YM UV scaling limit has a Lean proof) | (a) 2027–30: continuum theory built in 2026; (b) 2027–30: SU(5) existence claimed, disputed |
+| 8 | A | 4D quantum gravity via $\mathrm{AdS}_4/\mathrm{CFT}_3$ | Mathematical physics (quantum gravity & CFT) | Open (both parts contested) | 2028–2036: a bootstrap no-go for (b) may come by 2029 |
+| 9 | B | Prime patterns: Bateman–Horn and quantitative Goldbach | Analytic & additive number theory | True (both parts) | 2027–2032: parity barrier needs one conceptual break |
+| 10 | B | Transcendental numbers: Schanuel and Kontsevich–Zagier periods | Transcendental number theory & geometry | True (both parts) | 2030–2040: must rule out infinitely many relations at once; no entry point |
+| 11 | B | Char-$p$/mixed resolution of singularities, flip termination, and abundance | Birational & algebraic geometry | True (both parts) | 2027–2030: long structured case analyses, ideal for AI with Lean |
+| 12 | B | Classification by invariants: smooth $4$-manifolds ($11/8$, $\mathcal{S}_4$ & decidability), Novikov/Farrell–Jones, quasidiagonality and the UCT | Differential & geometric topology; operator algebras | (a, c.1, d) Probably true; (b, c.2) open | 2028–2035: (b.1) claimed false Dec 2026; (b.2) 2030–40 |
+| 13 | B | Cosmic censorship for vacuum Einstein equations | Gravitational physics & geometric PDE | Probably true (both parts) | 2029–2036: harder than one engineered example, but a structured programme |
+| 14 | B | 3D fluid dynamics & turbulence: generic Navier–Stokes, $4/5$ law, and intermittency | PDEs, probability & fluid dynamics | (a) Open; (b, c) true | 2028–2035: special singular flows built in 2026; generic control is next |
+| 15 | B | Condensed matter: 3D crystallization, dilute Bose–Einstein condensation, and Hubbard-model $d$-wave superconductivity | Mathematical physics (statistical mechanics) | (a, b) True; (c) open, leaning true | (b) 2027–31; (a) 2029–37; (c) 2030–42: 3D percolation fell in 2026 |
+| 16 | C | Quantum proofs: $\mathrm{QCMA} \subsetneq \mathrm{QMA}$ and Quantum PCP | Quantum complexity & many-body physics | (a) True; (b) open (leaning true) | (b) 2027–31: code-construction search; (a) 2030–42: implies P ≠ PSPACE |
+| 17 | C | Deterministic dynamics: near-integrable twist chaos, Furstenberg–Littlewood–Margulis, and MLC/Fatou | Dynamical systems & ergodic theory | (a, b, c.2) True; (c.1) probably true | 2027–2031: computer-assisted bounds; large-parameter case fell in 2026 |
+| 18 | C | 3D statistical mechanics: Ising conformal invariance, universality, and the spin-glass phase | Probability & statistical mechanics | True (all three parts) | (a, b) 2028–36: 3D is no longer a blind spot; (c) 2030–40: frustration blocks every tool |
 
 **Independence.** No problem in Part I is known to reduce to another:
 

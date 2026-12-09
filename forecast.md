@@ -1,61 +1,68 @@
 # Forecast
 
-Revised 6 December 2026. Two clocks are tracked separately, because in 2026 they ran far apart:
+Revised 9 December 2026. The forecast treats AI capability as the driving variable, not any single researcher or lab. In 2026 one person working with Claude went from the Riemann Hypothesis to an announced proof of abc and Vojta in three weeks, and next year will bring more labs, more researchers and stronger models.
 
-- **Claim:** a full proof or disproof is announced by a recognized group, with a Lean proof or serious expert attention.
-- **Accepted:** the result has been checked independently and experts agree it holds.
+## Scenarios for the end of 2027
 
-The last column is the chance of a credible claim by the end of 2027. Expected total by then: 10 to 25 of the 69 parts claimed, and only a few accepted. The chance that every part is claimed by the end of 2027 is well under 1%.
+| Scenario | Chance | Parts of Part I claimed (of 67) |
+| --- | --- | --- |
+| Steady: 2026's pace continues across all fields | about 55% | 20–35 |
+| Jump: labs attack the list with much stronger systems | about 35% | 40–60 |
+| Slowdown: big claims such as abc fail on inspection | about 10% | under 20 |
 
-These are judgment calls, not forecasts with error bars. Each monthly update can compare the board against this page.
+Expected: about 30 parts claimed by the end of 2027, with fewer accepted. The chance that all 67 parts of Part I have a credible claim by then is about 10%. Part II cannot be settled by a Lean proof, so it is not counted here.
+
+The parts most likely to be last are the complexity separations (Problem 3 apart from (a)2, Problem 6, 16(a)), the independence of zeros (2(b)), Schanuel and the period conjecture (10), and the spin-glass phase (18(c)).
+
+## By part
+
+Claim means a full proof or disproof announced by a recognized group. Accepted means checked independently and agreed by experts. The last column is the chance of a credible claim by the end of 2027: High is above two in three, Medium is one in three to two in three, Low is below one in three.
 
 | Problem | Parts | Claim | Accepted | Claim by end of 2027 |
 | --- | --- | --- | --- | --- |
-| 1. Langlands | (a), (b) | 2030–2038 | 2032–2040 | Low |
-| 2. Riemann and friends | (a) | 2027–2029 | 2028–2031 | Medium |
-| | (b)1–3 | 2033–2043 | 2035–2045 | Low |
-| 3. P vs NP and beyond | (a)2 | 2028–2032 | 2030–2034 | Low |
-| | other parts | 2032–2045 | 2034–2048 | Low |
-| 4. Hodge and Tate | (a) | 2029–2037 | 2031–2040 | Low |
-| | (b) | 2028–2033 | 2030–2036 | Medium |
-| 5. Rational points | (b)2 at rank 2, (b)1 at rank ≤ 1 | 2027–2030 | 2029–2033 | Medium (special cases only) |
-| | full parts | 2030–2040 | 2032–2042 | Low |
-| 6. Cryptography | (a), (b), (c) | 2033–2048 | 2035–2050 | Low |
-| 7. Yang–Mills | (a)1–3 | 2027–2031 | 2029–2034 | Medium |
-| | (b) | 2027–2031 | 2028–2033 | Medium |
-| 8. Quantum gravity in AdS | (b) disproof | 2027–2032 | 2029–2034 | Low |
-| | (a), (b) proof | 2030–2040 | 2032–2042 | Low |
-| 9. Prime patterns | (a), (b) | 2028–2035 | 2030–2037 | Low |
-| 10. Transcendental numbers | (a), (b) | 2033–2043 | 2035–2045 | Low |
-| 11. Birational geometry | (a), (b)1, (b)2 | 2027–2031 | 2029–2034 | Medium |
-| 12. Classification by invariants | (b)1 | Claimed (Dec 2026) | 2027–2028 | Already claimed |
-| | (b)2 | 2033–2043 | 2035–2045 | Low |
-| | (c)1, (c)2, (d)1, (d)2 | 2027–2034 | 2029–2037 | Medium |
-| | (a) | 2030–2038 | 2032–2040 | Low |
-| 13. Cosmic censorship | (a), (b) | 2030–2038 | 2032–2040 | Low |
-| 14. Turbulence | (b) | 2028–2033 | 2030–2035 | Low |
-| | (a), (c) | 2030–2038 | 2032–2040 | Low |
-| 15. States of matter | (b) | 2028–2033 | 2030–2035 | Low |
-| | (a), (c) | 2031–2045 | 2033–2048 | Low |
-| 16. Quantum proofs | (b) | 2027–2033 | 2029–2035 | Medium |
-| | (a) | 2033–2048 | 2035–2050 | Low |
-| 17. Chaos and order | (c)1, (c)2 | 2027–2031 | 2029–2033 | Medium |
-| | (a), (b)1–3 | 2028–2035 | 2030–2037 | Low |
-| 18. 3D statistical mechanics | (a), (b) | 2029–2040 | 2032–2042 | Low |
-| | (c) | 2033–2048 | 2035–2050 | Low |
+| 1. Langlands | (a) | 2028–2033 | 2030–2035 | Low |
+| | (b) | 2027–2031 | 2028–2034 | Medium |
+| 2. Riemann and friends | (a) | 2027 | 2027–2028 | High |
+| | (b)1–3 | 2028–2037 | 2030–2040 | Low |
+| 3. P vs NP and beyond | (a)2 | 2027–2029 | 2027–2030 | Medium |
+| | other parts | 2028–2038 | 2029–2040 | Low |
+| 4. Hodge and Tate | (a) | 2027–2032 | 2028–2035 | Medium |
+| | (b) | 2027–2030 | 2028–2032 | Medium |
+| 5. Rational points | (a), (c), (d) | Claimed (Dec 2026) | 2027–2028 | Already claimed |
+| | (b)1, (b)2 | 2027–2029 | 2028–2030 | Medium |
+| 6. Cryptography | (a), (b), (c) | 2029–2040 | 2030–2042 | Low |
+| 7. Yang–Mills | (a)1–3 | 2027–2029 | 2027–2030 | High |
+| | (b) | 2027–2028 | 2027–2030 | High |
+| 8. Quantum gravity in AdS | (b) disproof | 2027–2028 | 2027–2029 | Medium |
+| | (a), (b) proof | 2027–2034 | 2028–2036 | Low |
+| 9. Prime patterns | (a), (b) | 2027–2030 | 2027–2032 | Medium |
+| 10. Transcendental numbers | (a), (b) | 2028–2038 | 2030–2040 | Low |
+| 11. Birational geometry | (a), (b)1, (b)2 | 2027–2028 | 2027–2030 | High |
+| 12. Classification by invariants | (b)1 | Claimed (Dec 2026) | 2027 | Already claimed |
+| | (b)2 | 2028–2038 | 2030–2040 | Low |
+| | (a), (c)1, (c)2, (d)1, (d)2 | 2027–2032 | 2028–2035 | Medium |
+| 13. Cosmic censorship | (a), (b) | 2027–2034 | 2029–2036 | Low |
+| 14. Turbulence | (b) | 2027–2029 | 2028–2031 | Medium |
+| | (a), (c) | 2027–2033 | 2028–2035 | Low |
+| 15. States of matter | (b) | 2027–2029 | 2027–2031 | Medium |
+| | (a), (c) | 2027–2038 | 2029–2042 | Low |
+| 16. Quantum proofs | (b) | 2027–2029 | 2027–2031 | Medium |
+| | (a) | 2028–2040 | 2030–2042 | Low |
+| 17. Chaos and order | (c)1, (c)2 | 2027–2028 | 2027–2030 | High |
+| | (a), (b)1–3 | 2027–2030 | 2027–2031 | Medium |
+| 18. 3D statistical mechanics | (a), (b) | 2027–2034 | 2028–2036 | Medium |
+| | (c) | 2028–2038 | 2030–2040 | Low |
 | A. Quantum gravity with Λ ≥ 0 | 1–4 | not a Lean target | needs physical judgment | Very low |
-| B. Large cardinals and HOD | 1, 2 | 2030–2045 | 2033–2048 | Very low |
+| B. Large cardinals and HOD | 1, 2 | 2028–2040 | 2030–2045 | Very low |
 
-Medium means roughly a one-in-three to one-in-two chance; Low means under about one in five.
+## How this page is updated
 
-## Changes from the list's original windows
+- When a forecast is beaten, the parts that share its methods are revised first. A capability jump across fields moves the scenario weights.
+- When a claim fails, or its proofs do not appear within a few months, the parts it touched move back.
+- Each monthly file says which scenario the month looks like.
 
-The full list gives one window per problem, dated to acceptance. On 6 December these were revised:
+## Revision history
 
-- 2(a): 2027–2030 to 2027–2029. Alpöge reports that his method gives GRH in general.
-- 3: 2035–2050 to 2032–2045, and (a)2 to 2028–2032. ETH was refuted and VP ≠ VNP claimed in 2026, though the main barriers stand.
-- 4: special cases are no longer a future window. Tate is claimed for all abelian varieties over finite fields, and Hodge for CM ones.
-- 7(b): 2032–2040 to 2028–2033. SU(5) existence is already claimed, though disputed.
-- 12(b)1: claimed false on 4 December. 12(b)2 moved later, to 2035–2045, because exotic spheres would make classification harder.
+6 December 2026: first version. Windows tied to the list's original estimates, with small changes for 2, 3, 4, 7 and 12.
 
-All other windows are unchanged.
+9 December 2026: rebuilt around AI capability after the abc and Vojta announcement. Most windows moved two to five years earlier. The expected count by the end of 2027 rose from 10–25 to about 30, and the chance of every part of Part I being claimed rose from under 1% to about 10%.
