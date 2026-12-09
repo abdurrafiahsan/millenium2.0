@@ -75,7 +75,7 @@ and whenever $k$ is finite, geometric Frobenius acts semisimply on $H^i_{\text{�
 
 ---
 
-## Problem 5: Rational Points — Effective $abc$, Bloch–Kato and Birch–Swinnerton-Dyer, Bombieri–Lang, and Vojta
+## Problem 5: Rational Points — Effective $abc$, Bloch–Kato and Birch–Swinnerton-Dyer, Bombieri–Lang, Vojta, and Zilber–Pink
 
 *Tier A*
 
@@ -104,6 +104,12 @@ where $\Omega_E = \int_{E(\mathbb{R})} |\omega|$ integrates a global minimal Né
 **(d) Vojta's Main Conjecture.** For every number field $K$, every finite set $S$ of places of $K$ containing the archimedean places, every smooth projective geometrically integral variety $X$ over $K$ with canonical divisor $K_X$, every ample divisor $A$ on $X$, and every normal crossings divisor $D$ on $X$ (reduced, effective, and over $\overline{K}$ locally defined in each completed local ring by $t_1 \cdots t_m$ for part of a regular system of parameters), let $h_{K_X}, h_A$ be Weil heights on $X(K)$ relative to $K$ (normalized by the absolute values of (a)) and $m_S(D, x) = \sum_{v \in S} \lambda_{D, v}(x)$ with $\lambda_{D, v}$ local Weil functions for $D$ (Bombieri–Gubler, 2006, Ch. 2), all determined up to bounded functions. Then for every $\varepsilon > 0$ there exist a proper Zariski-closed $Z \subsetneq X$ and $C \in \mathbb{R}$ with
 
 $$m_S(D, x) + h_{K_X}(x) \le \varepsilon\, h_A(x) + C \qquad \text{for all } x \in X(K) \setminus \big(Z \cup \operatorname{Supp} D\big).$$
+
+**(e) Zilber–Pink Conjecture for Mixed Shimura Varieties.** For every mixed Shimura variety $S$ over $\mathbb{C}$ (Pink, 1989) and every irreducible closed subvariety $Z \subseteq S$ not contained in any proper special subvariety of $S$, the set
+
+$$Z \;\cap \bigcup_{\substack{S' \subseteq S \text{ special} \\ \operatorname{codim}_S S' \,>\, \dim Z}} S'$$
+
+is not Zariski dense in $Z$, where special subvarieties are the irreducible components of Hecke translates of images of morphisms of mixed Shimura varieties into $S$ (Pink, 2005).
 
 ---
 

@@ -4,13 +4,13 @@ Revised 9 December 2026. The forecast treats AI capability as the driving variab
 
 ## Scenarios for the end of 2027
 
-| Scenario | Chance | Parts of Part I claimed (of 67) |
+| Scenario | Chance | Parts of Part I claimed (of 68) |
 | --- | --- | --- |
 | Steady: 2026's pace continues across all fields | about 55% | 20–35 |
 | Jump: labs attack the list with much stronger systems | about 35% | 40–60 |
 | Slowdown: big claims such as abc fail on inspection | about 10% | under 20 |
 
-Expected: about 30 parts claimed by the end of 2027, with fewer accepted. The chance that all 67 parts of Part I have a credible claim by then is about 10%. Part II cannot be settled by a Lean proof, so it is not counted here.
+Expected: about 30 parts claimed by the end of 2027, with fewer accepted. The chance that all 68 parts of Part I have a credible claim by then is about 10%. Part II cannot be settled by a Lean proof, so it is not counted here.
 
 The parts most likely to be last are the complexity separations (Problem 3 apart from (a)2, Problem 6, 16(a)), the independence of zeros (2(b)), Schanuel and the period conjecture (10), and the spin-glass phase (18(c)).
 
@@ -28,7 +28,7 @@ Claim means a full proof or disproof announced by a recognized group. Accepted m
 | | other parts | 2028–2038 | 2029–2040 | Low |
 | 4. Hodge and Tate | (a) | 2027–2032 | 2028–2035 | Medium |
 | | (b) | 2027–2030 | 2028–2032 | Medium |
-| 5. Rational points | (a), (c), (d) | Claimed (Dec 2026) | 2027–2028 | Already claimed |
+| 5. Rational points | (a), (c), (d), (e) | Claimed (Dec 2026) | 2027–2028 | Already claimed |
 | | (b)1, (b)2 | 2027–2029 | 2028–2030 | Medium |
 | 6. Cryptography | (a), (b), (c) | 2029–2040 | 2030–2042 | Low |
 | 7. Yang–Mills | (a)1–3 | 2027–2029 | 2027–2030 | High |
@@ -66,3 +66,5 @@ Claim means a full proof or disproof announced by a recognized group. Accepted m
 6 December 2026: first version. Windows tied to the list's original estimates, with small changes for 2, 3, 4, 7 and 12.
 
 9 December 2026: rebuilt around AI capability after the abc and Vojta announcement. Most windows moved two to five years earlier. The expected count by the end of 2027 rose from 10–25 to about 30, and the chance of every part of Part I being claimed rose from under 1% to about 10%.
+
+9 December 2026, later: part 5(e), Zilber–Pink, added to the list as already claimed. Part I now has 68 parts.

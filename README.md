@@ -4,9 +4,11 @@ A tracker for the [Millennium Problems 2.0](docs/full.md) list, released in Dece
 
 Last update: 9 December 2026.
 
-Problems: 0 solved, 0 claimed, 5 with partial results, 15 open (20 in all, split into 69 parts).
+Problems: 0 solved, 0 claimed, 5 with partial results, 15 open (20 in all, split into 70 parts).
 
-Parts: 0 solved, 4 claimed, 4 partial, 61 open.
+Parts: 0 solved, 5 claimed, 4 partial, 61 open.
+
+List revised 9 December 2026: part 5(e), Zilber–Pink, was added. It was added two days after a claim of it, so it entered as Claimed; see the [December notes](progress/2026-12.md).
 
 ## Status
 
@@ -47,6 +49,7 @@ Open means no full resolution. Partial means a special case was proved or claime
 | &nbsp;&nbsp;(b)2 | Birch–Swinnerton-Dyer in full | Open |  |  |
 | &nbsp;&nbsp;(c) | Bombieri–Lang | Claimed | Named in the 7 Dec announcement as part of the Vojta result. Proofs not released. The Lean statement matches the part and also covers singular varieties | [Raw Story](https://www.rawstory.com/number-theory/), [explainx](https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026) |
 | &nbsp;&nbsp;(d) | Vojta's main conjecture | Claimed | Announced 7 Dec 2026 with abc. Proofs not released. The Lean statement matches the part in full generality (normal crossings divisor, big rather than ample) and adds points of bounded degree | [Raw Story](https://www.rawstory.com/number-theory/), [explainx](https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026) |
+| &nbsp;&nbsp;(e) | Zilber–Pink for mixed Shimura varieties | Claimed | Added 9 Dec 2026. Claimed in effective form in the 7 Dec announcement. Proofs not released. The Lean statement builds Shimura varieties from scratch and has not yet been checked against Pink's definition | [Raw Story](https://www.rawstory.com/number-theory/), [explainx](https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026) |
 | **6. Cryptography** | | **Open** | | |
 | &nbsp;&nbsp;(a) | One-way functions exist | Open |  |  |
 | &nbsp;&nbsp;(b) | Post-quantum one-way functions exist | Open |  |  |
