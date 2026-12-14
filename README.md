@@ -4,9 +4,9 @@ A tracker for the [Millennium Problems 2.0](docs/full.md) list, released in Dece
 
 Last update: 14 December 2026.
 
-Problems: 0 solved, 0 claimed, 7 with partial results, 13 open (20 in all, split into 70 parts).
+Problems: 0 solved, 0 claimed, 10 with partial results, 10 open (20 in all, split into 70 parts).
 
-Parts: 0 solved, 7 claimed, 4 partial, 59 open.
+Parts: 0 solved, 9 claimed, 8 partial, 53 open.
 
 List revised 9 December 2026: part 5(e), Zilber–Pink, was added. It was added two days after a claim of it, so it entered as Claimed; see the [December notes](progress/2026-12.md).
 
@@ -18,9 +18,9 @@ Open means no full resolution. Partial means a special case was proved or claime
 
 | Problem / part | Question | Status | Notes | Sources |
 | --- | --- | --- | --- | --- |
-| **1. Langlands** | | **Open** | | |
+| **1. Langlands** | | **Partial** | | |
 | &nbsp;&nbsp;(a) | Langlands functoriality | Open |  |  |
-| &nbsp;&nbsp;(b) | Langlands reciprocity (Fontaine–Mazur–Langlands) | Open | Artin's holomorphy conjecture claimed with a new proof (Alpöge, 7 Dec 2026); automorphy of Artin representations only expected, not claimed | [Raw Story](https://www.rawstory.com/number-theory/) |
+| &nbsp;&nbsp;(b) | Langlands reciprocity (Fontaine–Mazur–Langlands) | Partial | OpenAI, Oct 2026: Fontaine–Mazur modularity for odd 2-dimensional representations of Gal(ℚ̄/ℚ) at the prime 2, with no residual conditions (missed in the list and in earlier sweeps). Artin holomorphy claimed by Alpöge and OpenAI, Dec 2026 | [OpenAI](https://github.com/openai/math/tree/main/preprints/Unrestricted-pro-modularity-at-the-prime-two-October-6-2026), [Raw Story](https://www.rawstory.com/number-theory/) |
 | **2. Riemann and friends** | | **Partial** | | |
 | &nbsp;&nbsp;(a) | Grand Riemann Hypothesis | Partial | Degree 1 over ℚ (RH and Dirichlet GRH), Lean-certified Nov 2026. ERH for Dedekind zeta functions of all number fields: OpenAI Lean proof, 12 Dec, passes independent machine checks; experts critical of the write-up. Alpöge also claims ERH (7 Dec, no proof released). Higher degree open | [Rubinstein](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/), [openai/math](https://github.com/openai/math/blob/main/CONTENTS.md), [MIT ERH checks](https://math.mit.edu/~drew/erh/) |
 | &nbsp;&nbsp;(b)1 | L(1/2, χ) ≠ 0 for all primitive characters | Open | Function-field analogue for 100% of quadratic characters, Sep 2026 | [arXiv](https://arxiv.org/abs/2609.11855) |
@@ -46,7 +46,7 @@ Open means no full resolution. Partial means a special case was proved or claime
 | **5. Rational points** | | **Partial** | | |
 | &nbsp;&nbsp;(a) | Uniformly computable effective abc | Claimed | Announced 7 Dec 2026 (Alpöge and a colleague, with Claude) as uniform over number fields and optimal to first order. Proofs not released. The Lean statements match the part: over every number field the constant is written out explicitly in terms of the degree and discriminant, so one algorithm covers all fields. OpenAI (12 Dec) proved effective abc over ℤ in Lean, checked independently, which covers the ℚ case; its number-field version has no computable constant | [Raw Story](https://www.rawstory.com/number-theory/), [MACCUS](https://maccus.fr/en/abc-conjecture-claude/), [MIT abc checks](https://math.mit.edu/~drew/abc/) |
 | &nbsp;&nbsp;(b)1 | Bloch–Kato for modular forms | Open |  |  |
-| &nbsp;&nbsp;(b)2 | Birch–Swinnerton-Dyer in full | Open |  |  |
+| &nbsp;&nbsp;(b)2 | Birch–Swinnerton-Dyer in full | Partial | OpenAI, Oct 2026: the full formula, with Ш finite, whenever some q-power Selmer group has corank ≤ 1; with Goldfeld, for a density-one set of quadratic twists. Colmez called it "pure PR" | [OpenAI](https://github.com/openai/math/tree/main/preprints/Exact-Birch-Swinnerton-Dyer-Formula-from-Low-Selmer-Corank-October-7-2026), [Vibe Math Lab](https://vibemathlab.com/guide/openai-math-repository-famous-problems) |
 | &nbsp;&nbsp;(c) | Bombieri–Lang | Claimed | Named in the 7 Dec announcement as part of the Vojta result. Proofs not released. The Lean statement matches the part and also covers singular varieties. Also claimed by OpenAI in a manuscript, 12 Dec, without a Lean proof | [Raw Story](https://www.rawstory.com/number-theory/), [explainx](https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026) |
 | &nbsp;&nbsp;(d) | Vojta's main conjecture | Claimed | Announced 7 Dec 2026 with abc. Proofs not released. The Lean statement matches the part in full generality (normal crossings divisor, big rather than ample) and adds points of bounded degree. Also claimed by OpenAI in a manuscript, 12 Dec, without a Lean proof | [Raw Story](https://www.rawstory.com/number-theory/), [explainx](https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026) |
 | &nbsp;&nbsp;(e) | Zilber–Pink for mixed Shimura varieties | Claimed | Added 9 Dec 2026. Claimed in effective form in the 7 Dec announcement. Proofs not released. The Lean statement builds Shimura varieties from scratch and has not yet been checked against Pink's definition. Also claimed by OpenAI in a manuscript, 12 Dec, without a Lean proof | [Raw Story](https://www.rawstory.com/number-theory/), [explainx](https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026) |
@@ -75,8 +75,8 @@ Open means no full resolution. Partial means a special case was proved or claime
 | &nbsp;&nbsp;(b) | Kontsevich–Zagier period conjecture | Open |  |  |
 | **11. Birational geometry** | | **Partial** | | |
 | &nbsp;&nbsp;(a) | Resolution of singularities in char p and over ℤ | Claimed | Anonymous 4.5-million-line Lean proof, posted 6 Dec 2026 by Bhatt and Kollár; it compiles. Stated for perfect fields of characteristic p and for schemes over ℤ, with a log-resolution form. Whether it covers imperfect fields and the exact embedded form asked here is still to be checked | [Bhatt–Kollár](https://www.math.ias.edu/~bhatt/resolutions/overview.pdf), [Emergent](https://emergent.sh/news/anonymous-4-5m-line-lean-proof-targets) |
-| &nbsp;&nbsp;(b)1 | Termination of flips | Open |  |  |
-| &nbsp;&nbsp;(b)2 | Abundance | Open |  |  |
+| &nbsp;&nbsp;(b)1 | Termination of flips | Partial | OpenAI, Oct 2026: termination for projective log canonical fourfolds in characteristic 0 (dimension 4 only) | [OpenAI](https://github.com/openai/math/tree/main/preprints/Termination-for-projective-log-canonical-fourfolds-with-rational-boundary-September-24-2026) |
+| &nbsp;&nbsp;(b)2 | Abundance | Claimed | OpenAI, Oct 2026: log abundance in every dimension over fields of characteristic 0, using its own proof of Iitaka subadditivity. Covers this part. No Lean proof of abundance; no expert assessment found. Missed in the list and earlier sweeps | [OpenAI](https://github.com/openai/math/tree/main/preprints/Log-abundance-in-characteristic-zero-September-24-2026), [subadditivity](https://github.com/openai/math/tree/main/preprints/Orbifold-and-logarithmic-Iitaka-subadditivity-September-26-2026) |
 | **12. Classification by invariants** | | **Partial** | | |
 | &nbsp;&nbsp;(a) | 11/8 conjecture | Open |  |  |
 | &nbsp;&nbsp;(b)1 | Smooth 4D Poincaré conjecture | Claimed (disproof) | Two independent Lean disproofs: OpenAI (4 Dec) and Alpöge with Claude (posted by Manolescu and other topologists, 7 Dec). Both pass independent machine checks. The topologists say they do not yet understand the proof; expert review ongoing | [MIT checks](https://math.mit.edu/~drew/exotic4sphere/), [Manolescu repo](https://github.com/manolesc/ExoticFourSphere), [OfficeChai](https://officechai.com/ai/openai-says-it-has-disproved-the-smooth-4d-poincare-conjecture-the-last-open-piece-of-maths-most-famous-shape-problem/) |
@@ -85,16 +85,16 @@ Open means no full resolution. Partial means a special case was proved or claime
 | &nbsp;&nbsp;(c)2 | Farrell–Jones conjecture | Open |  |  |
 | &nbsp;&nbsp;(d)1 | Quasidiagonality of faithful traces | Open |  |  |
 | &nbsp;&nbsp;(d)2 | UCT for nuclear C*-algebras | Open |  |  |
-| **13. Cosmic censorship** | | **Open** | | |
+| **13. Cosmic censorship** | | **Partial** | | |
 | &nbsp;&nbsp;(a) | Weak cosmic censorship | Open |  |  |
-| &nbsp;&nbsp;(b) | Strong cosmic censorship | Open |  |  |
+| &nbsp;&nbsp;(b) | Strong cosmic censorship | Partial | OpenAI, Sep 2026: the same H¹ formulation for generic data near each rotating subextremal Kerr black hole (a local case; generic means dense G_δ) | [OpenAI](https://github.com/openai/math/tree/main/preprints/Generic-Future-Inextendibility-with-Square-Integrable-Connection-Near-a-Fixed-Kerr-Spacetime-September-23-2026) |
 | **14. Turbulence** | | **Open** | | |
 | &nbsp;&nbsp;(a) | Generic Navier–Stokes regularity | Open | Special blowup solutions claimed Sep and Nov 2026 | [OpenAI](https://openai.com/index/navier-stokes-solution/), [audit](https://arxiv.org/abs/2610.08144) |
 | &nbsp;&nbsp;(b) | Weak zeroth law | Open |  |  |
 | &nbsp;&nbsp;(c) | 4/5 law and intermittency | Open |  |  |
-| **15. States of matter** | | **Open** | | |
+| **15. States of matter** | | **Partial** | | |
 | &nbsp;&nbsp;(a) | 3D crystallization at positive temperature | Open | 2D Coulomb lattice result, Nov 2026 | [full list](docs/full.md#problem-15-condensed-matter-crystallization-boseeinstein-condensation-and-superconductivity) |
-| &nbsp;&nbsp;(b) | Bose–Einstein condensation at fixed density | Open |  |  |
+| &nbsp;&nbsp;(b) | Bose–Einstein condensation at fixed density | Claimed | OpenAI, Sep 2026: for every bounded, nonnegative, finite-range interaction, condensation at all small densities and all temperatures from 0 up to the square of the density, which is this part. Lean covers only the hard-sphere ground state. Missed in the list and earlier sweeps | [OpenAI](https://github.com/openai/math/tree/main/preprints/A-density-uniform-condensate-bound-for-dilute-Bose-gases-September-27-2026), [Lean scope](https://github.com/openai/math/blob/main/lean/docs/267.md) |
 | &nbsp;&nbsp;(c) | d-wave superconductivity in the Hubbard model | Open |  |  |
 
 ### Tier C
