@@ -116,7 +116,7 @@ where $\mathfrak{a}_\chi \in \{0, 1\}$ satisfies $\chi(-1) = (-1)^{\mathfrak{a}_
 
 **Expected answer:** both parts true.
 
-**AI outlook (revised 9 December 2026):** (a) 2027–2028; (b) 2030–2040. The degree-1 case over $\mathbb{Q}$ is Lean-certified, a new proof of ERH for Dedekind zeta functions was announced on 7 December 2026, and Alpöge reports a line toward RH for motives that he believes works for elliptic curves over $\mathbb{Q}$. If it extends to $\mathrm{GL}_n$ over number fields, (a) could be claimed within months. Part (b) asks whether zeros are related to each other, which the method does not touch. It needs a second idea, though AI-scale exploration has repeatedly found second ideas sooner than expected.
+**AI outlook (revised 14 December 2026):** (a) 2027–2028; (b) 2030–2040. The degree-1 case over $\mathbb{Q}$ is Lean-certified, OpenAI posted a Lean proof of ERH for the Dedekind zeta function of every number field on 12 December 2026 (it passes independent machine checks), Alpöge announced his own proof of ERH on 7 December, and Alpöge reports a line toward RH for motives that he believes works for elliptic curves over $\mathbb{Q}$. If it extends to $\mathrm{GL}_n$ over number fields, (a) could be claimed within months. Part (b) asks whether zeros are related to each other, which the method does not touch. It needs a second idea, though AI-scale exploration has repeatedly found second ideas sooner than expected.
 
 ---
 
@@ -262,7 +262,7 @@ is not Zariski dense in $Z$. Here the special subvarieties of $S$ are the irredu
 
 **Expected answer:** (a, b, c, e) true; (d) probably true.
 
-**AI outlook (revised 9 December 2026):** 2027–2030. On 7 December 2026 Alpöge and a colleague announced, with Claude, uniform abc over number fields, effective Roth and Mordell, and Vojta's conjecture with Bombieri–Lang. Only Lean statements are public so far. If the proofs compile and match the statements here, (a), (c) and (d) could be accepted within a year or two. Part (b) is in the same circle of ideas: rank-2 BSD and central Bloch–Kato of analytic rank $\le 1$ are the natural next targets, while Bloch–Kato at rank $\ge 2$ and at non-critical integers needs new Euler-system ideas. Part (e), added on 9 December 2026, was claimed in the same announcement in an effective form for all mixed Shimura varieties.
+**AI outlook (revised 9 December 2026):** 2027–2030. On 7 December 2026 Alpöge and a colleague announced, with Claude, uniform abc over number fields, effective Roth and Mordell, and Vojta's conjecture with Bombieri–Lang. Only Lean statements are public so far. If the proofs compile and match the statements here, (a), (c) and (d) could be accepted within a year or two. Part (b) is in the same circle of ideas: rank-2 BSD and central Bloch–Kato of analytic rank $\le 1$ are the natural next targets, while Bloch–Kato at rank $\ge 2$ and at non-critical integers needs new Euler-system ideas. Part (e), added on 9 December 2026, was claimed in the same announcement in an effective form for all mixed Shimura varieties. On 12 December OpenAI independently claimed abc, Vojta with strong Bombieri–Lang, and effective Zilber–Pink; its Lean proof of effective abc over $\mathbb{Z}$ passes independent checks, which settles the $\mathbb{Q}$ case of (a) if the statement review holds, but its number-field constant is not computable.
 
 ---
 
@@ -461,7 +461,7 @@ is **injective** (equivalently, injective on the localized ring $\widetilde{\mat
 
 **Expected answer:** both parts true.
 
-**AI outlook (revised 9 December 2026):** 2030–2040 (new irrationality results: 2027–2029). AI-driven searches should produce new irrationality proofs for individual constants soon. Schanuel and the period conjecture require ruling out infinitely many relations at once, and no current method has an entry point. This is one of the problems most likely to outlast a general rise in AI capability.
+**AI outlook (revised 14 December 2026):** (a) claimed on 12 December 2026; (b) 2027–2032. OpenAI posted a 21-page proof of Schanuel's conjecture with a Lean proof whose statement is exactly (a) and which passes independent kernel checks; expert review has just begun. This had been rated one of the parts most likely to outlast a general rise in AI capability, so the forecast for (b) moved earlier too. The same batch claims the algebraic independence of odd zeta values and the Mumford–Tate conjecture for abelian varieties, both close to the period conjecture, though (b) needs control of all periods at once.
 
 ---
 
@@ -493,7 +493,7 @@ Yet two monumental barriers halt the global theory in dimension $\ge 4$:
 
 **Expected answer:** both parts true.
 
-**AI outlook (revised 9 December 2026):** 2027–2030. Resolution in dimension 4 in positive characteristic and termination of flips in dimension 4 are long, structured case analyses, the kind of work AI with Lean now handles at scale. The general case needs new invariants, but the gap between dimension 4 and all dimensions is the kind that sustained autonomous research narrows quickly.
+**AI outlook (revised 14 December 2026):** (a) claimed on 6 December 2026; (b) 2027–2030. An anonymous 4.5-million-line Lean proof of resolution of singularities and semistable reduction in positive and mixed characteristic, posted by Bhatt and Kollár, compiles; whether its statements cover imperfect base fields and the exact embedded form of (a) is still being checked. For (b): resolution in dimension 4 in positive characteristic and termination of flips in dimension 4 are long, structured case analyses, the kind of work AI with Lean now handles at scale. The general case needs new invariants, but the gap between dimension 4 and all dimensions is the kind that sustained autonomous research narrows quickly.
 
 ---
 
@@ -558,7 +558,7 @@ is an isomorphism (Rosenberg–Schochet, 1987; Blackadar, *K-Theory for Operator
 
 **Expected answer:** (a, c.1, d.1, d.2) probably true; (b) genuinely unknown; (c.2) open for general exotic finitely presented groups (such as Gromov monsters).
 
-**AI outlook (revised 9 December 2026):** 2028–2035; (b.1) claimed false on 4 December 2026; (b.2) 2030–2040. OpenAI claimed exotic four-spheres through Khovanov homology and nonabelian monopoles, and expert checking is pending. If the claim holds, (b.2) gets harder, because an algorithm must then separate exotic spheres from the standard one, or be proved impossible. Novikov will likely precede full Farrell–Jones, which may fail for exotic groups. The UCT (d.2) has been reduced to crossed products by finite cyclic groups, a concrete target for AI-scale structural search, and the 11/8 bound is a natural target for equivariant stable homotopy computation.
+**AI outlook (revised 14 December 2026):** 2028–2035; (b.1) claimed false on 4 December 2026; (b.2) 2030–2040. OpenAI claimed exotic four-spheres through Khovanov homology and nonabelian monopoles, and on 7 December topologists posted a second, independent Lean disproof produced by Alpöge with Claude; both Lean proofs pass independent checks, and expert checking is pending. If the claim holds, (b.2) gets harder, because an algorithm must then separate exotic spheres from the standard one, or be proved impossible. Novikov will likely precede full Farrell–Jones, which may fail for exotic groups. The UCT (d.2) has been reduced to crossed products by finite cyclic groups, a concrete target for AI-scale structural search, and the 11/8 bound is a natural target for equivariant stable homotopy computation.
 
 ---
 
@@ -835,7 +835,7 @@ $$\inf_{x \in \mathbb{Z}^3}\ \liminf_{L \to \infty}\ \mathbb{E}\big[\langle \sig
 | # | Tier | Problem | Field | Expected answer | AI window and why |
 | --- | --- | --- | --- | --- | --- |
 | 1 | S | Langlands functoriality and reciprocity | Number theory & representation theory | True (both parts) | 2028–2035: geometric version fell in 2024; Artin and Dedekind claimed Dec 2026 |
-| 2 | S | Automorphic zeros: Grand Riemann and Grand Simplicity | Analytic number theory | True (both parts; $n = 1$ GRH over $\mathbb{Q}$ has a Lean proof) | (a) 2027–28: ERH claimed, RH for elliptic curves in sight; (b) 2030–40: no method for relations between zeros |
+| 2 | S | Automorphic zeros: Grand Riemann and Grand Simplicity | Analytic number theory | True (both parts; $n = 1$ GRH over $\mathbb{Q}$ has a Lean proof) | (a) 2027–28: ERH has a Lean proof (Dec 2026), RH for elliptic curves in sight; (b) 2030–40: no method for relations between zeros |
 | 3 | S | $\mathrm{NP} \not\subseteq \mathrm{P/poly}$, $\mathrm{PromiseBPP} = \mathrm{PromiseP}$, exponential circuit hardness of $\mathrm{NP} \cap \mathrm{E}$, $\mathrm{NP} \neq \mathrm{coNP}$ & proof optimality, infinite $\mathrm{PH}$, $\mathrm{BPP} \subsetneq \mathrm{BQP}$, and $\mathrm{BQP} \not\subseteq \mathrm{PH}$ | Theoretical computer science (complexity) | (a.1, a.2, a.4(i), a.5, b.1) True; (a.3, a.4(ii), b.2) probably true | 2029–2040: barriers still stand, but ETH and VP ≠ VNP fell in 2026 |
 | 4 | A | Motives: Hodge and Tate in characteristic $p$ | Algebraic geometry | (a) Probably true; (b) true | 2028–2035: Tate for abelian varieties and Hodge for CM ones claimed in 2026 |
 | 5 | A | Rational points on varieties: effective $abc$, Bloch–Kato for modular forms with full BSD, Bombieri–Lang, Vojta, and Zilber–Pink | Arithmetic geometry | (a, b, c, e) True; (d) probably true | 2027–2030: abc, Vojta and Bombieri–Lang announced Dec 2026; BSD next |
@@ -843,8 +843,8 @@ $$\inf_{x \in \mathbb{Z}^3}\ \liminf_{L \to \infty}\ \mathbb{E}\big[\langle \sig
 | 7 | A | 4D Yang–Mills confinement and continuum chiral $\mathrm{SU}(5)$ gauge theory | Mathematical physics (QFT) | True (both parts; pure YM UV scaling limit has a Lean proof) | (a) 2027–30: continuum theory built in 2026; (b) 2027–30: SU(5) existence claimed, disputed |
 | 8 | A | 4D quantum gravity via $\mathrm{AdS}_4/\mathrm{CFT}_3$ | Mathematical physics (quantum gravity & CFT) | Open (both parts contested) | 2028–2036: a bootstrap no-go for (b) may come by 2029 |
 | 9 | B | Prime patterns: Bateman–Horn and quantitative Goldbach | Analytic & additive number theory | True (both parts) | 2027–2032: parity barrier needs one conceptual break |
-| 10 | B | Transcendental numbers: Schanuel and Kontsevich–Zagier periods | Transcendental number theory & geometry | True (both parts) | 2030–2040: must rule out infinitely many relations at once; no entry point |
-| 11 | B | Char-$p$/mixed resolution of singularities, flip termination, and abundance | Birational & algebraic geometry | True (both parts) | 2027–2030: long structured case analyses, ideal for AI with Lean |
+| 10 | B | Transcendental numbers: Schanuel and Kontsevich–Zagier periods | Transcendental number theory & geometry | True (both parts) | (a) claimed Dec 2026 with Lean proof; (b) 2027–2032 |
+| 11 | B | Char-$p$/mixed resolution of singularities, flip termination, and abundance | Birational & algebraic geometry | True (both parts) | (a) claimed Dec 2026 with Lean proof; (b) 2027–2030 |
 | 12 | B | Classification by invariants: smooth $4$-manifolds ($11/8$, $\mathcal{S}_4$ & decidability), Novikov/Farrell–Jones, quasidiagonality and the UCT | Differential & geometric topology; operator algebras | (a, c.1, d) Probably true; (b, c.2) open | 2028–2035: (b.1) claimed false Dec 2026; (b.2) 2030–40 |
 | 13 | B | Cosmic censorship for vacuum Einstein equations | Gravitational physics & geometric PDE | Probably true (both parts) | 2029–2036: harder than one engineered example, but a structured programme |
 | 14 | B | 3D fluid dynamics & turbulence: generic Navier–Stokes, $4/5$ law, and intermittency | PDEs, probability & fluid dynamics | (a) Open; (b, c) true | 2028–2035: special singular flows built in 2026; generic control is next |

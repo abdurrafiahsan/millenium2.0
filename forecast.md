@@ -1,18 +1,18 @@
 # Forecast
 
-Revised 9 December 2026. The forecast treats AI capability as the driving variable, not any single researcher or lab. In 2026 one person working with Claude went from the Riemann Hypothesis to an announced proof of abc and Vojta in three weeks, and next year will bring more labs, more researchers and stronger models.
+Revised 14 December 2026. The forecast treats AI capability as the driving variable, not any single researcher or lab. In 2026 one person working with Claude went from the Riemann Hypothesis to an announced proof of abc and Vojta in three weeks, and next year will bring more labs, more researchers and stronger models.
 
 ## Scenarios for the end of 2027
 
 | Scenario | Chance | Parts of Part I claimed (of 68) |
 | --- | --- | --- |
-| Steady: 2026's pace continues across all fields | about 55% | 20–35 |
-| Jump: labs attack the list with much stronger systems | about 35% | 40–60 |
+| Steady: 2026's pace continues across all fields | about 45% | 20–35 |
+| Jump: labs attack the list with much stronger systems | about 45% | 40–60 |
 | Slowdown: big claims such as abc fail on inspection | about 10% | under 20 |
 
-Expected: about 30 parts claimed by the end of 2027, with fewer accepted. The chance that all 68 parts of Part I have a credible claim by then is about 10%. Part II cannot be settled by a Lean proof, so it is not counted here.
+Expected: about 35 parts claimed by the end of 2027, with fewer accepted. The chance that all 68 parts of Part I have a credible claim by then is about 10%. Part II cannot be settled by a Lean proof, so it is not counted here.
 
-The parts most likely to be last are the complexity separations (Problem 3 apart from (a)2, Problem 6, 16(a)), the independence of zeros (2(b)), Schanuel and the period conjecture (10), and the spin-glass phase (18(c)).
+The parts most likely to be last are the complexity separations (Problem 3 apart from (a)2, Problem 6, 16(a)), the independence of zeros (2(b)), the period conjecture (10(b)), and the spin-glass phase (18(c)).
 
 ## By part
 
@@ -36,8 +36,10 @@ Claim means a full proof or disproof announced by a recognized group. Accepted m
 | 8. Quantum gravity in AdS | (b) disproof | 2027–2028 | 2027–2029 | Medium |
 | | (a), (b) proof | 2027–2034 | 2028–2036 | Low |
 | 9. Prime patterns | (a), (b) | 2027–2030 | 2027–2032 | Medium |
-| 10. Transcendental numbers | (a), (b) | 2028–2038 | 2030–2040 | Low |
-| 11. Birational geometry | (a), (b)1, (b)2 | 2027–2028 | 2027–2030 | High |
+| 10. Transcendental numbers | (a) | Claimed (Dec 2026) | 2027–2028 | Already claimed |
+| | (b) | 2027–2032 | 2028–2035 | Medium |
+| 11. Birational geometry | (a) | Claimed (Dec 2026) | 2027–2028 | Already claimed |
+| | (b)1, (b)2 | 2027–2028 | 2027–2030 | High |
 | 12. Classification by invariants | (b)1 | Claimed (Dec 2026) | 2027 | Already claimed |
 | | (b)2 | 2028–2038 | 2030–2040 | Low |
 | | (a), (c)1, (c)2, (d)1, (d)2 | 2027–2032 | 2028–2035 | Medium |
@@ -68,3 +70,5 @@ Claim means a full proof or disproof announced by a recognized group. Accepted m
 9 December 2026: rebuilt around AI capability after the abc and Vojta announcement. Most windows moved two to five years earlier. The expected count by the end of 2027 rose from 10–25 to about 30, and the chance of every part of Part I being claimed rose from under 1% to about 10%.
 
 9 December 2026, later: part 5(e), Zilber–Pink, added to the list as already claimed. Part I now has 68 parts.
+
+14 December 2026: Schanuel (10(a)) and resolution of singularities (11(a)) claimed, both with Lean proofs, and OpenAI independently claimed abc, ERH and Vojta. Schanuel had been listed among the parts most likely to be last, so this counts as a forecast beaten. Jump raised from 35% to 45% and Steady lowered to 45%; expected count raised to about 35. The period conjecture 10(b) moved from Low to Medium, since the same batch claims odd zeta values and Mumford–Tate, which are close to it.

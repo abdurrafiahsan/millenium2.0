@@ -2,11 +2,11 @@
 
 A tracker for the [Millennium Problems 2.0](docs/full.md) list, released in December 2026. It has 20 problems. Most are split into parts (a), (b) and so on, and each part is tracked under its problem. Updated once a month. Notes for each month are in [progress](progress/). Expected timelines for each part are in [forecast](forecast.md).
 
-Last update: 9 December 2026.
+Last update: 14 December 2026.
 
-Problems: 0 solved, 0 claimed, 5 with partial results, 15 open (20 in all, split into 70 parts).
+Problems: 0 solved, 0 claimed, 7 with partial results, 13 open (20 in all, split into 70 parts).
 
-Parts: 0 solved, 5 claimed, 4 partial, 61 open.
+Parts: 0 solved, 7 claimed, 4 partial, 59 open.
 
 List revised 9 December 2026: part 5(e), Zilber–Pink, was added. It was added two days after a claim of it, so it entered as Claimed; see the [December notes](progress/2026-12.md).
 
@@ -22,7 +22,7 @@ Open means no full resolution. Partial means a special case was proved or claime
 | &nbsp;&nbsp;(a) | Langlands functoriality | Open |  |  |
 | &nbsp;&nbsp;(b) | Langlands reciprocity (Fontaine–Mazur–Langlands) | Open | Artin's holomorphy conjecture claimed with a new proof (Alpöge, 7 Dec 2026); automorphy of Artin representations only expected, not claimed | [Raw Story](https://www.rawstory.com/number-theory/) |
 | **2. Riemann and friends** | | **Partial** | | |
-| &nbsp;&nbsp;(a) | Grand Riemann Hypothesis | Partial | Degree 1 over ℚ (RH and Dirichlet GRH), Lean-certified Nov 2026. New proof of ERH for Dedekind zeta functions claimed 7 Dec; RH for elliptic curves over ℚ described as a line he believes works, not claimed | [Quanta](https://www.quantamagazine.org/update/169569/), [Rubinstein](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/) |
+| &nbsp;&nbsp;(a) | Grand Riemann Hypothesis | Partial | Degree 1 over ℚ (RH and Dirichlet GRH), Lean-certified Nov 2026. ERH for Dedekind zeta functions of all number fields: OpenAI Lean proof, 12 Dec, passes independent machine checks; experts critical of the write-up. Alpöge also claims ERH (7 Dec, no proof released). Higher degree open | [Rubinstein](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/), [openai/math](https://github.com/openai/math/blob/main/CONTENTS.md), [MIT ERH checks](https://math.mit.edu/~drew/erh/) |
 | &nbsp;&nbsp;(b)1 | L(1/2, χ) ≠ 0 for all primitive characters | Open | Function-field analogue for 100% of quadratic characters, Sep 2026 | [arXiv](https://arxiv.org/abs/2609.11855) |
 | &nbsp;&nbsp;(b)2 | Zeros of Dirichlet L-functions are simple and never shared | Open |  |  |
 | &nbsp;&nbsp;(b)3 | Zero heights are linearly independent over ℚ | Open |  |  |
@@ -44,12 +44,12 @@ Open means no full resolution. Partial means a special case was proved or claime
 | &nbsp;&nbsp;(a) | Hodge conjecture | Partial | CM abelian varieties, claimed Oct 2026, under audit | [openai/math](https://github.com/openai/math), [FT via FourWeekMBA](https://fourweekmba.com/ai-openais-ai-hodge-proof-is-still-unverified-ft-reports/) |
 | &nbsp;&nbsp;(b) | Tate conjecture and Frobenius semisimplicity | Partial | Abelian fourfolds over finite fields (Broe, Aug 2026); all abelian varieties claimed (OpenAI, Oct 2026) | [arXiv](https://arxiv.org/abs/2608.28651), [Wikipedia](https://en.wikipedia.org/wiki/Tate_conjecture) |
 | **5. Rational points** | | **Partial** | | |
-| &nbsp;&nbsp;(a) | Uniformly computable effective abc | Claimed | Announced 7 Dec 2026 (Alpöge and a colleague, with Claude) as uniform over number fields and optimal to first order. Proofs not released. The Lean statements match the part: over every number field the constant is written out explicitly in terms of the degree and discriminant, so one algorithm covers all fields | [Raw Story](https://www.rawstory.com/number-theory/), [MACCUS](https://maccus.fr/en/abc-conjecture-claude/) |
+| &nbsp;&nbsp;(a) | Uniformly computable effective abc | Claimed | Announced 7 Dec 2026 (Alpöge and a colleague, with Claude) as uniform over number fields and optimal to first order. Proofs not released. The Lean statements match the part: over every number field the constant is written out explicitly in terms of the degree and discriminant, so one algorithm covers all fields. OpenAI (12 Dec) proved effective abc over ℤ in Lean, checked independently, which covers the ℚ case; its number-field version has no computable constant | [Raw Story](https://www.rawstory.com/number-theory/), [MACCUS](https://maccus.fr/en/abc-conjecture-claude/), [MIT abc checks](https://math.mit.edu/~drew/abc/) |
 | &nbsp;&nbsp;(b)1 | Bloch–Kato for modular forms | Open |  |  |
 | &nbsp;&nbsp;(b)2 | Birch–Swinnerton-Dyer in full | Open |  |  |
-| &nbsp;&nbsp;(c) | Bombieri–Lang | Claimed | Named in the 7 Dec announcement as part of the Vojta result. Proofs not released. The Lean statement matches the part and also covers singular varieties | [Raw Story](https://www.rawstory.com/number-theory/), [explainx](https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026) |
-| &nbsp;&nbsp;(d) | Vojta's main conjecture | Claimed | Announced 7 Dec 2026 with abc. Proofs not released. The Lean statement matches the part in full generality (normal crossings divisor, big rather than ample) and adds points of bounded degree | [Raw Story](https://www.rawstory.com/number-theory/), [explainx](https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026) |
-| &nbsp;&nbsp;(e) | Zilber–Pink for mixed Shimura varieties | Claimed | Added 9 Dec 2026. Claimed in effective form in the 7 Dec announcement. Proofs not released. The Lean statement builds Shimura varieties from scratch and has not yet been checked against Pink's definition | [Raw Story](https://www.rawstory.com/number-theory/), [explainx](https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026) |
+| &nbsp;&nbsp;(c) | Bombieri–Lang | Claimed | Named in the 7 Dec announcement as part of the Vojta result. Proofs not released. The Lean statement matches the part and also covers singular varieties. Also claimed by OpenAI in a manuscript, 12 Dec, without a Lean proof | [Raw Story](https://www.rawstory.com/number-theory/), [explainx](https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026) |
+| &nbsp;&nbsp;(d) | Vojta's main conjecture | Claimed | Announced 7 Dec 2026 with abc. Proofs not released. The Lean statement matches the part in full generality (normal crossings divisor, big rather than ample) and adds points of bounded degree. Also claimed by OpenAI in a manuscript, 12 Dec, without a Lean proof | [Raw Story](https://www.rawstory.com/number-theory/), [explainx](https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026) |
+| &nbsp;&nbsp;(e) | Zilber–Pink for mixed Shimura varieties | Claimed | Added 9 Dec 2026. Claimed in effective form in the 7 Dec announcement. Proofs not released. The Lean statement builds Shimura varieties from scratch and has not yet been checked against Pink's definition. Also claimed by OpenAI in a manuscript, 12 Dec, without a Lean proof | [Raw Story](https://www.rawstory.com/number-theory/), [explainx](https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026) |
 | **6. Cryptography** | | **Open** | | |
 | &nbsp;&nbsp;(a) | One-way functions exist | Open |  |  |
 | &nbsp;&nbsp;(b) | Post-quantum one-way functions exist | Open |  |  |
@@ -70,16 +70,16 @@ Open means no full resolution. Partial means a special case was proved or claime
 | **9. Prime patterns** | | **Open** | | |
 | &nbsp;&nbsp;(a) | Bateman–Horn (includes twin primes) | Open | Bounded prime gap lowered to 186, Sep 2026 | [Science News](https://www.sciencenews.org/article/human-math-record-twin-primes-openai) |
 | &nbsp;&nbsp;(b) | Goldbach with Hardy–Littlewood count | Open |  |  |
-| **10. Transcendental numbers** | | **Open** | | |
-| &nbsp;&nbsp;(a) | Schanuel's conjecture | Open |  |  |
+| **10. Transcendental numbers** | | **Partial** | | |
+| &nbsp;&nbsp;(a) | Schanuel's conjecture | Claimed | OpenAI, 12 Dec 2026: 21-page proof and a 1.4-million-line Lean proof. The Lean statement is exactly this part, and the proof passes independent kernel replays with standard axioms only. Expert review just starting | [openai/math](https://github.com/openai/math/blob/main/CONTENTS.md), [MIT Schanuel checks](https://math.mit.edu/~drew/schanuel/), [Mad Robot](https://madrobot.blog/2026/12/13/openai-abc-schanuel-riemann-proofs-lean/) |
 | &nbsp;&nbsp;(b) | Kontsevich–Zagier period conjecture | Open |  |  |
-| **11. Birational geometry** | | **Open** | | |
-| &nbsp;&nbsp;(a) | Resolution of singularities in char p and over ℤ | Open |  |  |
+| **11. Birational geometry** | | **Partial** | | |
+| &nbsp;&nbsp;(a) | Resolution of singularities in char p and over ℤ | Claimed | Anonymous 4.5-million-line Lean proof, posted 6 Dec 2026 by Bhatt and Kollár; it compiles. Stated for perfect fields of characteristic p and for schemes over ℤ, with a log-resolution form. Whether it covers imperfect fields and the exact embedded form asked here is still to be checked | [Bhatt–Kollár](https://www.math.ias.edu/~bhatt/resolutions/overview.pdf), [Emergent](https://emergent.sh/news/anonymous-4-5m-line-lean-proof-targets) |
 | &nbsp;&nbsp;(b)1 | Termination of flips | Open |  |  |
 | &nbsp;&nbsp;(b)2 | Abundance | Open |  |  |
 | **12. Classification by invariants** | | **Partial** | | |
 | &nbsp;&nbsp;(a) | 11/8 conjecture | Open |  |  |
-| &nbsp;&nbsp;(b)1 | Smooth 4D Poincaré conjecture | Claimed (disproof) | OpenAI preprints, 4 Dec 2026: exotic 4-spheres exist. Not yet checked by experts | [OfficeChai](https://officechai.com/ai/openai-says-it-has-disproved-the-smooth-4d-poincare-conjecture-the-last-open-piece-of-maths-most-famous-shape-problem/), [Artiverse](https://www.artiverse.ca/openai-adds-six-manuscripts-claiming-a-4d-poincar-breakthrough/) |
+| &nbsp;&nbsp;(b)1 | Smooth 4D Poincaré conjecture | Claimed (disproof) | Two independent Lean disproofs: OpenAI (4 Dec) and Alpöge with Claude (posted by Manolescu and other topologists, 7 Dec). Both pass independent machine checks. The topologists say they do not yet understand the proof; expert review ongoing | [MIT checks](https://math.mit.edu/~drew/exotic4sphere/), [Manolescu repo](https://github.com/manolesc/ExoticFourSphere), [OfficeChai](https://officechai.com/ai/openai-says-it-has-disproved-the-smooth-4d-poincare-conjecture-the-last-open-piece-of-maths-most-famous-shape-problem/) |
 | &nbsp;&nbsp;(b)2 | Deciding when two simply connected 4-manifolds are the same | Open |  |  |
 | &nbsp;&nbsp;(c)1 | Novikov conjecture | Open |  |  |
 | &nbsp;&nbsp;(c)2 | Farrell–Jones conjecture | Open |  |  |
