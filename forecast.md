@@ -1,6 +1,6 @@
 # Forecast
 
-Revised 14 December 2026. The forecast treats AI capability as the driving variable, not any single researcher or lab. In 2026 one person working with Claude went from the Riemann Hypothesis to an announced proof of abc and Vojta in three weeks, and next year will bring more labs, more researchers and stronger models.
+Revised 20 December 2026. The forecast treats AI capability as the driving variable, not any single researcher or lab. In 2026 one person working with Claude went from the Riemann Hypothesis to an announced proof of abc and Vojta in three weeks, and next year will bring more labs, more researchers and stronger models.
 
 ## Scenarios for the end of 2027
 
@@ -27,10 +27,10 @@ Claim means a full proof or disproof announced by a recognized group. Accepted m
 | 3. P vs NP and beyond | (a)2 | 2027–2029 | 2027–2030 | Medium |
 | | other parts | 2028–2038 | 2029–2040 | Low |
 | 4. Hodge and Tate | (a) | 2027–2032 | 2028–2035 | Medium |
-| | (b) | 2027–2030 | 2028–2032 | Medium |
+| | (b) | 2027–2029 | 2028–2031 | Medium |
 | 5. Rational points | (a), (c), (d), (e) | Claimed (Dec 2026) | 2027–2028 | Already claimed |
 | | (b)1 | 2027–2029 | 2028–2030 | Medium |
-| | (b)2 | 2027–2028 | 2028–2030 | High |
+| | (b)2 | 2027 | 2028–2029 | High |
 | 6. Cryptography | (a), (b), (c) | 2029–2040 | 2030–2042 | Low |
 | 7. Yang–Mills | (a)1–3 | 2027–2029 | 2027–2030 | High |
 | | (b) | 2027–2028 | 2027–2030 | High |
@@ -77,3 +77,5 @@ Claim means a full proof or disproof announced by a recognized group. Accepted m
 14 December 2026: Schanuel (10(a)) and resolution of singularities (11(a)) claimed, both with Lean proofs, and OpenAI independently claimed abc, ERH and Vojta. Schanuel had been listed among the parts most likely to be last, so this counts as a forecast beaten. Jump raised from 35% to 45% and Steady lowered to 45%; expected count raised to about 35. The period conjecture 10(b) moved from Low to Medium, since the same batch claims odd zeta values and Mumford–Tate, which are close to it.
 
 14 December 2026, later: reading OpenAI's repository directly turned up October results the list had missed. Abundance (11(b)2) and Bose–Einstein condensation (15(b)) are claimed, and 1(b), 5(b)2, 11(b)1 and 13(b) have partial results. Windows for 1(b), 5(b)2 and 13(b) moved earlier. These are corrections to the baseline, not new progress, so the scenario weights are unchanged.
+
+20 December 2026: BSD rank part (OpenAI) and Tate for divisors claimed; Alpöge's abc and Vojta proofs released and machine-checked. No part changed status. 5(b)2 window moved to 2027, since only the leading-term formula remains; 4(b) moved slightly earlier.
