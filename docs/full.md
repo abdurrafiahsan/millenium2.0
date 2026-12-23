@@ -461,7 +461,7 @@ is **injective** (equivalently, injective on the localized ring $\widetilde{\mat
 
 **Expected answer:** both parts true.
 
-**AI outlook (revised 14 December 2026):** (a) claimed on 12 December 2026; (b) 2027–2032. OpenAI posted a 21-page proof of Schanuel's conjecture with a Lean proof whose statement is exactly (a) and which passes independent kernel checks; expert review has just begun. This had been rated one of the parts most likely to outlast a general rise in AI capability, so the forecast for (b) moved earlier too. The same batch claims the algebraic independence of odd zeta values and the Mumford–Tate conjecture for abelian varieties, both close to the period conjecture, though (b) needs control of all periods at once.
+**AI outlook (revised 14 December 2026):** (a) claimed on 12 December 2026; (b) 2027–2030. OpenAI posted a 21-page proof of Schanuel's conjecture with a Lean proof whose statement is exactly (a) and which passes independent kernel checks; expert review has just begun. This had been rated one of the parts most likely to outlast a general rise in AI capability, so the forecast for (b) moved earlier too. The same batch claims two special cases of (b): the period conjecture for abelian varieties over number fields, and for multiple zeta values (π, ζ(3), ζ(5), … algebraically independent). The full conjecture still needs every period of every variety.
 
 ---
 
@@ -843,7 +843,7 @@ $$\inf_{x \in \mathbb{Z}^3}\ \liminf_{L \to \infty}\ \mathbb{E}\big[\langle \sig
 | 7 | A | 4D Yang–Mills confinement and continuum chiral $\mathrm{SU}(5)$ gauge theory | Mathematical physics (QFT) | True (both parts; pure YM UV scaling limit has a Lean proof) | (a) 2027–30: continuum theory built in 2026; (b) 2027–30: SU(5) existence claimed, disputed |
 | 8 | A | 4D quantum gravity via $\mathrm{AdS}_4/\mathrm{CFT}_3$ | Mathematical physics (quantum gravity & CFT) | Open (both parts contested) | 2028–2036: a bootstrap no-go for (b) may come by 2029 |
 | 9 | B | Prime patterns: Bateman–Horn and quantitative Goldbach | Analytic & additive number theory | True (both parts) | 2027–2032: parity barrier needs one conceptual break |
-| 10 | B | Transcendental numbers: Schanuel and Kontsevich–Zagier periods | Transcendental number theory & geometry | True (both parts) | (a) claimed Dec 2026 with Lean proof; (b) 2027–2032 |
+| 10 | B | Transcendental numbers: Schanuel and Kontsevich–Zagier periods | Transcendental number theory & geometry | True (both parts) | (a) claimed Dec 2026 with Lean proof; (b) 2027–2030, special cases claimed |
 | 11 | B | Char-$p$/mixed resolution of singularities, flip termination, and abundance | Birational & algebraic geometry | True (both parts) | (a) claimed Dec 2026 with Lean proof; (b.2) claimed Oct 2026; (b.1) 2027–2030 |
 | 12 | B | Classification by invariants: smooth $4$-manifolds ($11/8$, $\mathcal{S}_4$ & decidability), Novikov/Farrell–Jones, quasidiagonality and the UCT | Differential & geometric topology; operator algebras | (a, c.1, d) Probably true; (b, c.2) open | 2028–2035: (b.1) claimed false Dec 2026; (b.2) 2030–40 |
 | 13 | B | Cosmic censorship for vacuum Einstein equations | Gravitational physics & geometric PDE | Probably true (both parts) | 2029–2036: harder than one engineered example, but a structured programme |

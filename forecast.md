@@ -1,6 +1,6 @@
 # Forecast
 
-Revised 20 December 2026. The forecast treats AI capability as the driving variable, not any single researcher or lab. In 2026 one person working with Claude went from the Riemann Hypothesis to an announced proof of abc and Vojta in three weeks, and next year will bring more labs, more researchers and stronger models.
+Revised 23 December 2026. The forecast treats AI capability as the driving variable, not any single researcher or lab. In 2026 one person working with Claude went from the Riemann Hypothesis to an announced proof of abc and Vojta in three weeks, and next year will bring more labs, more researchers and stronger models.
 
 ## Scenarios for the end of 2027
 
@@ -38,7 +38,7 @@ Claim means a full proof or disproof announced by a recognized group. Accepted m
 | | (a), (b) proof | 2027–2034 | 2028–2036 | Low |
 | 9. Prime patterns | (a), (b) | 2027–2030 | 2027–2032 | Medium |
 | 10. Transcendental numbers | (a) | Claimed (Dec 2026) | 2027–2028 | Already claimed |
-| | (b) | 2027–2032 | 2028–2035 | Medium |
+| | (b) | 2027–2030 | 2028–2033 | Medium |
 | 11. Birational geometry | (a) | Claimed (Dec 2026) | 2027–2028 | Already claimed |
 | | (b)2 | Claimed (Oct 2026) | 2027–2028 | Already claimed |
 | | (b)1 | 2027–2028 | 2027–2030 | High |
@@ -79,3 +79,5 @@ Claim means a full proof or disproof announced by a recognized group. Accepted m
 14 December 2026, later: reading OpenAI's repository directly turned up October results the list had missed. Abundance (11(b)2) and Bose–Einstein condensation (15(b)) are claimed, and 1(b), 5(b)2, 11(b)1 and 13(b) have partial results. Windows for 1(b), 5(b)2 and 13(b) moved earlier. These are corrections to the baseline, not new progress, so the scenario weights are unchanged.
 
 20 December 2026: BSD rank part (OpenAI) and Tate for divisors claimed; Alpöge's abc and Vojta proofs released and machine-checked. No part changed status. 5(b)2 window moved to 2027, since only the leading-term formula remains; 4(b) moved slightly earlier.
+
+23 December 2026: 10(b) reclassified Partial. OpenAI's 12 December results on periods of abelian varieties and multiple zeta values are special cases of the period conjecture; on 14 December they were wrongly logged as only related. Window moved slightly earlier.

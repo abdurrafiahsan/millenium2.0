@@ -2,11 +2,11 @@
 
 A tracker for the [Millennium Problems 2.0](docs/full.md) list, released in December 2026. It has 20 problems. Most are split into parts (a), (b) and so on, and each part is tracked under its problem. Updated once a month. Notes for each month are in [progress](progress/). Expected timelines for each part are in [forecast](forecast.md).
 
-Last update: 20 December 2026.
+Last update: 23 December 2026.
 
 Problems: 0 solved, 0 claimed, 10 with partial results, 10 open (20 in all, split into 70 parts).
 
-Parts: 0 solved, 9 claimed, 8 partial, 53 open.
+Parts: 0 solved, 9 claimed, 9 partial, 52 open.
 
 List revised 9 December 2026: part 5(e), Zilber–Pink, was added. It was added two days after a claim of it, so it entered as Claimed; see the [December notes](progress/2026-12.md).
 
@@ -72,7 +72,7 @@ Open means no full resolution. Partial means a special case was proved or claime
 | &nbsp;&nbsp;(b) | Goldbach with Hardy–Littlewood count | Open |  |  |
 | **10. Transcendental numbers** | | **Partial** | | |
 | &nbsp;&nbsp;(a) | Schanuel's conjecture | Claimed | OpenAI, 12 Dec 2026: 21-page proof and a 1.4-million-line Lean proof. The Lean statement is exactly this part, and the proof passes independent kernel replays with standard axioms only. Expert review just starting | [openai/math](https://github.com/openai/math/blob/main/CONTENTS.md), [MIT Schanuel checks](https://math.mit.edu/~drew/schanuel/), [Mad Robot](https://madrobot.blog/2026/12/13/openai-abc-schanuel-riemann-proofs-lean/) |
-| &nbsp;&nbsp;(b) | Kontsevich–Zagier period conjecture | Open |  |  |
+| &nbsp;&nbsp;(b) | Kontsevich–Zagier period conjecture | Partial | OpenAI, 12 Dec 2026: the period conjecture for abelian varieties over number fields (transcendence degree of the period matrix equals the dimension of the Mumford–Tate group), extended to 1-motives; and for multiple zeta values: π, ζ(3), ζ(5), … algebraically independent, with the Hoffman basis over ℚ̄. The zeta results are in Lean; the abelian-variety result is not. A broader claim on Hexagon (Goel, 13 Dec, AI-generated, no expert response) is not counted | [OpenAI](https://github.com/openai/math/tree/main/preprints/The-Mumford-Tate-conjecture-for-abelian-varieties-December-11-2026), [OpenAI zeta](https://github.com/openai/math/tree/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026), [Lean scope](https://github.com/openai/math/blob/main/lean/docs/382.md) |
 | **11. Birational geometry** | | **Partial** | | |
 | &nbsp;&nbsp;(a) | Resolution of singularities in char p and over ℤ | Claimed | Anonymous 4.5-million-line Lean proof, posted 6 Dec 2026 by Bhatt and Kollár; it compiles. Stated for perfect fields of characteristic p and for schemes over ℤ, with a log-resolution form. Whether it covers imperfect fields and the exact embedded form asked here is still to be checked | [Bhatt–Kollár](https://www.math.ias.edu/~bhatt/resolutions/overview.pdf), [Emergent](https://emergent.sh/news/anonymous-4-5m-line-lean-proof-targets) |
 | &nbsp;&nbsp;(b)1 | Termination of flips | Partial | OpenAI, Oct 2026: termination for projective log canonical fourfolds in characteristic 0 (dimension 4 only) | [OpenAI](https://github.com/openai/math/tree/main/preprints/Termination-for-projective-log-canonical-fourfolds-with-rational-boundary-September-24-2026) |
