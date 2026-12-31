@@ -1,16 +1,16 @@
 # Forecast
 
-Revised 23 December 2026. The forecast treats AI capability as the driving variable, not any single researcher or lab. In 2026 one person working with Claude went from the Riemann Hypothesis to an announced proof of abc and Vojta in three weeks, and next year will bring more labs, more researchers and stronger models.
+Revised 31 December 2026. The forecast treats AI capability as the driving variable, not any single researcher or lab. In late 2026 one person working with Claude went from the Riemann Hypothesis to announced proofs of abc, Vojta, Grand Riemann, and GLₙ Langlands reciprocity within six weeks, while OpenAI produced Schanuel and full Birch–Swinnerton-Dyer; next year will bring more labs, more researchers and stronger models.
 
 ## Scenarios for the end of 2027
 
 | Scenario | Chance | Parts of Part I claimed (of 68) |
 | --- | --- | --- |
-| Steady: 2026's pace continues across all fields | about 45% | 20–35 |
-| Jump: labs attack the list with much stronger systems | about 45% | 40–60 |
-| Slowdown: big claims such as abc fail on inspection | about 10% | under 20 |
+| Steady: 2026's pace continues across all fields | about 40% | 25–40 |
+| Jump: labs attack the list with much stronger systems | about 50% | 45–62 |
+| Slowdown: big claims such as abc, BSD, or Langlands fail on inspection | about 10% | under 22 |
 
-Expected: about 35 parts claimed by the end of 2027, with fewer accepted. The chance that all 68 parts of Part I have a credible claim by then is about 10%. Part II cannot be settled by a Lean proof, so it is not counted here.
+Expected: about 40 parts claimed by the end of 2027, with fewer accepted. The chance that all 68 parts of Part I have a credible claim by then is about 15%. Part II cannot be settled by a Lean proof, so it is not counted here. Twelve parts enter 2027 as claimed with zero human-confirmed yet, so the verification backlog is already large.
 
 The parts most likely to be last are the complexity separations (Problem 3 apart from (a)2, Problem 6, 16(a)), the independence of zeros (2(b)), the period conjecture (10(b)), and the spin-glass phase (18(c)).
 
@@ -20,17 +20,16 @@ Claim means a full proof or disproof announced by a recognized group. Accepted m
 
 | Problem | Parts | Claim | Accepted | Claim by end of 2027 |
 | --- | --- | --- | --- | --- |
-| 1. Langlands | (a) | 2028–2033 | 2030–2035 | Low |
-| | (b) | 2027–2030 | 2028–2033 | Medium |
-| 2. Riemann and friends | (a) | 2027 | 2027–2028 | High |
+| 1. Langlands | (a) | 2027–2030 | 2028–2032 | Medium |
+| | (b) | Claimed (Dec 2026) | 2027–2029 | Already claimed |
+| 2. Riemann and friends | (a) | Claimed (Dec 2026) | 2027–2028 | Already claimed |
 | | (b)1–3 | 2028–2037 | 2030–2040 | Low |
 | 3. P vs NP and beyond | (a)2 | 2027–2029 | 2027–2030 | Medium |
 | | other parts | 2028–2038 | 2029–2040 | Low |
 | 4. Hodge and Tate | (a) | 2027–2032 | 2028–2035 | Medium |
 | | (b) | 2027–2029 | 2028–2031 | Medium |
-| 5. Rational points | (a), (c), (d), (e) | Claimed (Dec 2026) | 2027–2028 | Already claimed |
-| | (b)1 | 2027–2029 | 2028–2030 | Medium |
-| | (b)2 | 2027 | 2028–2029 | High |
+| 5. Rational points | (a), (b)2, (c), (d), (e) | Claimed (Dec 2026) | 2027–2028 | Already claimed |
+| | (b)1 | 2027–2028 | 2028–2029 | High |
 | 6. Cryptography | (a), (b), (c) | 2029–2040 | 2030–2042 | Low |
 | 7. Yang–Mills | (a)1–3 | 2027–2029 | 2027–2030 | High |
 | | (b) | 2027–2028 | 2027–2030 | High |
@@ -81,3 +80,5 @@ Claim means a full proof or disproof announced by a recognized group. Accepted m
 20 December 2026: BSD rank part (OpenAI) and Tate for divisors claimed; Alpöge's abc and Vojta proofs released and machine-checked. No part changed status. 5(b)2 window moved to 2027, since only the leading-term formula remains; 4(b) moved slightly earlier.
 
 23 December 2026: 10(b) reclassified Partial. OpenAI's 12 December results on periods of abelian varieties and multiple zeta values are special cases of the period conjecture; on 14 December they were wrongly logged as only related. Window moved slightly earlier.
+
+31 December 2026: 1(b) (Langlands reciprocity) and 2(a) (Grand Riemann Hypothesis) moved to Claimed and 1(a) (Langlands functoriality) moved to Partial after Alpöge's 29 December GLₙ formalization; 5(b)2 (full Birch–Swinnerton-Dyer) moved to Claimed after OpenAI's 25 December release. 1(b) had been placed in 2027–2030 (Medium) and 5(b)2 had a 2027 Claim window, and 12 parts now enter 2027 as claimed with 0 accepted. Jump raised from 45% to 50% and Steady lowered to 40%; expected count by end of 2027 raised from about 35 to about 40, and the chance of all 68 Part I parts being claimed raised to about 15%. 1(a) moved earlier to 2027–2030 (Medium) since GLₙ and Weil-restriction functoriality are now claimed, and 5(b)1 moved to 2027–2028 (High) given full BSD, Kato's cyclotomic main conjecture away from 2, and equivariant Artin-twist rank results in the 25 December batch.
